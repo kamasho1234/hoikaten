@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "tsukuba",
   "municipalityName": "つくば市",
-  "asOf": "2026-11-27",
-  "fetchedAt": "2026-11-27",
+  "asOf": "2026-11-30",
+  "fetchedAt": "2026-11-30",
   "sourceName": "つくば市「保育施設空き情報」",
   "sourceUrl": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/kodomobuyojihoikuka/gyomuannai/2/1005950.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.tsukuba.lg.jp/material/files/group/65/R090101akiwaku.pdf"
+    "vacancy": "https://www.city.tsukuba.lg.jp/material/files/group/65/R090101waku.pdf"
   },
   "metrics": [
     "vacancy",
@@ -14,7 +14,7 @@
   ],
   "subtitle": "2027年1月入所用の募集数",
   "notes": [
-    "つくば市は入所月の前々月ごろに「2027年1月入所用」の募集数を公表しています。この数は2026-11-27時点のものです。",
+    "つくば市は入所月の前々月ごろに「2027年1月入所用」の募集数を公表しています。この数は2026-11-30時点のものです。",
     "募集数は現時点での見込みの数となります。園の職員体制等により、実際の受け入れ数は変更となる場合がございます。",
     "募集数が０でも、退所や転所等により空きができて内定となる場合があります。",
     "区分は 公立＝公立保育所、私立＝私立保育所、認定＝認定こども園、小規模＝小規模保育事業所 です。",
@@ -130,7 +130,7 @@
     {"id":"907","name":"おのざきスマイル保育園","w":null,"c":2,"vacancy":[0,0,1,0,2,0],"enrolled":[12,18,17,24,22,24]},
     {"id":"908","name":"つくばエンジェル保育園","w":null,"c":2,"vacancy":[0,0,0,0,0,0],"enrolled":[12,15,18,18,18,19]},
     {"id":"910","name":"東岡保育園","w":null,"c":2,"vacancy":[0,0,0,0,0,0],"enrolled":[6,11,18,21,23,22]},
-    {"id":"911","name":"松代の森保育園","w":null,"c":3,"vacancy":[0,0,1,null,null,null],"enrolled":[3,6,4,null,null,null]},
+    {"id":"911","name":"松代の森保育園","w":null,"c":3,"vacancy":[0,1,1,null,null,null],"enrolled":[3,5,4,null,null,null]},
     {"id":"912","name":"わかばのもり保育園手代木","w":null,"c":2,"vacancy":[0,0,0,0,0,3],"enrolled":[6,16,18,18,18,15]},
     {"id":"913","name":"万博公園みつぼし保育園","w":null,"c":2,"vacancy":[0,0,0,0,0,0],"enrolled":[12,20,24,24,23,23]},
     {"id":"914","name":"しらゆり西栗山保育園","w":null,"c":2,"vacancy":[0,0,0,0,0,13],"enrolled":[9,18,18,17,19,7]},

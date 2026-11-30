@@ -1,8 +1,8 @@
 {
   "municipalitySlug": "abiko",
   "municipalityName": "我孫子市",
-  "asOf": "2026-11-25",
-  "fetchedAt": "2026-11-25",
+  "asOf": "2026-11-30",
+  "fetchedAt": "2026-11-30",
   "sourceName": "我孫子市「保育施設の空き状況」",
   "sourceUrl": "https://www.city.abiko.chiba.jp/kosodate/children/preschool/nursery/vacancy/hoikuen_aki.html",
   "sourceFiles": {
@@ -48,7 +48,7 @@
     {"id":"寿","name":"寿","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","△","△"]},
     {"id":"湖北台","name":"湖北台","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","△","×","△","×"]},
     {"id":"つくし野","name":"つくし野","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","△","△","〇","×"]},
-    {"id":"湖北","name":"湖北","w":null,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["△","×","×","×","×","×"]},
+    {"id":"湖北","name":"湖北","w":null,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"慈紘","name":"慈紘","w":null,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"双葉","name":"双葉","w":null,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"天王台双葉","name":"天王台双葉","w":null,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","△","×","×","×","×"]},
@@ -69,7 +69,7 @@
     {"id":"恵愛こども園","name":"恵愛こども園","w":null,"c":2,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"柏鳳","name":"柏鳳","w":null,"c":2,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","△","×","×"]},
     {"id":"わかくさ","name":"わかくさ","w":null,"c":2,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
-    {"id":"ぴくしーらんど","name":"ぴくしーらんど","w":null,"c":3,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×",null,null,null]},
+    {"id":"ぴくしーらんど","name":"ぴくしーらんど","w":null,"c":3,"vacancy":[null,null,null,null,null,null],"symbols":["×","△","×",null,null,null]},
     {"id":"あびこ若松","name":"あびこ若松","w":null,"c":3,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×",null,null,null]},
     {"id":"我孫子さくらっ子","name":"我孫子さくらっ子","w":null,"c":3,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×",null,null,null]},
     {"id":"羽くくむ保育園","name":"羽くくむ保育園","w":null,"c":4,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×",null,null,null]}

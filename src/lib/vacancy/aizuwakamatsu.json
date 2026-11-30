@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "aizuwakamatsu",
   "municipalityName": "会津若松市",
-  "asOf": "2026-10-23",
-  "fetchedAt": "2026-11-29",
+  "asOf": "2026-11-27",
+  "fetchedAt": "2026-11-30",
   "sourceName": "会津若松市「保育所・認定こども園（保育部分）受入予定数」",
   "sourceUrl": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024092400010/",
   "sourceFiles": {
-    "vacancy": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024092400010/file_contents/20261023.pdf"
+    "vacancy": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024092400010/file_contents/20261127.pdf"
   },
   "metrics": [
     "symbol"
@@ -59,9 +59,9 @@
       ],
       "symbols": [
         "△",
-        "△",
         "▲",
         "▲",
+        "×",
         "▲",
         "×"
       ]
@@ -81,7 +81,7 @@
       ],
       "symbols": [
         "×",
-        "〇",
+        "△",
         "▲",
         "▲",
         "▲",
@@ -171,7 +171,7 @@
         "▲",
         "△",
         "△",
-        "▲",
+        "△",
         "▲",
         "×"
       ]
@@ -195,7 +195,7 @@
         "×",
         "×",
         "×",
-        "▲"
+        "×"
       ]
     },
     {
@@ -213,7 +213,7 @@
       ],
       "symbols": [
         "×",
-        "×",
+        "▲",
         "▲",
         "×",
         "△",
@@ -498,7 +498,7 @@
         null
       ],
       "symbols": [
-        "×",
+        "▲",
         "▲",
         "×",
         "×",
@@ -676,7 +676,7 @@
       "symbols": [
         "×",
         "〇",
-        "〇",
+        "×",
         "▲",
         "〇",
         "▲"
@@ -696,7 +696,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "▲",
         "×",
         "▲",
         null,
@@ -762,7 +762,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "▲",
         "×",
         "△",
         null,
@@ -807,28 +807,6 @@
       ],
       "symbols": [
         "×",
-        "▲",
-        "▲",
-        null,
-        null,
-        null
-      ]
-    },
-    {
-      "id": "マウントベビーハウス",
-      "name": "マウントベビーハウス",
-      "w": null,
-      "c": 2,
-      "vacancy": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "symbols": [
-        "▲",
         "▲",
         "▲",
         null,
