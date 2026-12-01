@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "uruma",
   "municipalityName": "うるま市",
-  "asOf": "2026-11-02",
-  "fetchedAt": "2026-11-30",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "うるま市「保育所等 空き状況一覧」",
   "sourceUrl": "https://www.city.uruma.lg.jp/1005003000/contents/p000014.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.uruma.lg.jp/documents/8960/akiwaku2.pdf"
+    "vacancy": "https://www.city.uruma.lg.jp/documents/8960/akiwaku.pdf"
   },
   "metrics": [
     "vacancy"
@@ -130,9 +130,9 @@
       "w": null,
       "c": 0,
       "vacancy": [
-        0,
-        0,
-        1,
+        null,
+        null,
+        null,
         3,
         4,
         3
@@ -158,10 +158,10 @@
       "w": null,
       "c": 0,
       "vacancy": [
-        0,
-        0,
-        0,
-        0,
+        null,
+        null,
+        null,
+        null,
         0,
         0
       ]
@@ -175,7 +175,7 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         1
       ]
@@ -203,8 +203,8 @@
         0,
         0,
         2,
-        0,
         1,
+        0,
         3
       ]
     },
@@ -284,10 +284,10 @@
       "w": null,
       "c": 0,
       "vacancy": [
-        0,
-        0,
-        0,
-        1,
+        null,
+        null,
+        null,
+        null,
         0,
         0
       ]
@@ -312,10 +312,10 @@
       "w": null,
       "c": 0,
       "vacancy": [
-        0,
-        0,
-        0,
-        0,
+        null,
+        null,
+        null,
+        null,
         0,
         2
       ]
@@ -326,11 +326,11 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        0,
-        0,
-        0,
-        0,
-        0,
+        null,
+        null,
+        null,
+        null,
+        null,
         0
       ]
     },
@@ -438,7 +438,7 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        2,
+        0,
         0,
         1,
         0,
@@ -452,11 +452,11 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        0,
-        0,
-        0,
-        0,
-        0,
+        null,
+        null,
+        null,
+        null,
+        null,
         0
       ]
     },
@@ -466,8 +466,8 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        0,
-        0,
+        null,
+        null,
         1,
         0,
         0,
@@ -511,9 +511,9 @@
         null,
         null,
         null,
-        7,
+        6,
         9,
-        7
+        8
       ]
     },
     {
@@ -652,7 +652,7 @@
         null,
         null,
         0,
-        0,
+        1,
         0
       ]
     },
@@ -665,8 +665,8 @@
         null,
         null,
         null,
-        6,
-        1,
+        5,
+        2,
         0
       ]
     },
@@ -694,7 +694,7 @@
         null,
         null,
         0,
-        3,
+        1,
         0
       ]
     },
@@ -723,7 +723,7 @@
         null,
         2,
         3,
-        2
+        3
       ]
     },
     {
@@ -737,7 +737,7 @@
         null,
         5,
         2,
-        3
+        4
       ]
     },
     {
@@ -763,7 +763,7 @@
         null,
         null,
         null,
-        2,
+        1,
         2,
         5
       ]
@@ -792,7 +792,7 @@
         null,
         null,
         4,
-        4,
+        3,
         4
       ]
     },
@@ -932,7 +932,7 @@
         null,
         null,
         5,
-        2,
+        3,
         2
       ]
     },
@@ -987,7 +987,7 @@
         null,
         null,
         null,
-        4,
+        5,
         3,
         3
       ]

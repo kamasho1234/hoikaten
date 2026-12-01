@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "kagoshima",
   "municipalityName": "鹿児島市",
-  "asOf": "2026-11-25",
-  "fetchedAt": "2026-11-25",
+  "asOf": "2026-11-26",
+  "fetchedAt": "2026-12-02",
   "sourceName": "鹿児島市「保育施設空き状況一覧」",
   "sourceUrl": "https://www.city.kagoshima.lg.jp/kosodate/hoiku/kosodate/kosodate/hoikusho/hoikusho/hoikusisetuaki.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.kagoshima.lg.jp/kosodate/hoiku/kosodate/kosodate/hoikusho/hoikusho/documents/ho_1.pdf"
+    "vacancy": "https://www.city.kagoshima.lg.jp/kosodate/hoiku/kosodate/kosodate/hoikusho/hoikusho/documents/l.pdf"
   },
   "metrics": [
     "symbol"
@@ -180,7 +180,7 @@
     {"id":"谷山北部-サウスこまどり保育園","name":"サウスこまどり保育園","w":4,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山北部-ゆうかり保育園","name":"ゆうかり保育園","w":4,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山北部-たにやまサニーサイド保育園","name":"たにやまサニーサイド保育園","w":4,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
-    {"id":"谷山北部-坂之上保育園","name":"坂之上保育園","w":4,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
+    {"id":"谷山北部-坂之上保育園","name":"坂之上保育園","w":4,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","○","×","×"]},
     {"id":"谷山北部-坂之上第2保育園","name":"坂之上第2保育園","w":4,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山北部-ペコちゃん保育園坂之上","name":"ペコちゃん保育園坂之上","w":4,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山北部-影原保育園","name":"影原保育園","w":4,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","○","×","○","×","×"]},

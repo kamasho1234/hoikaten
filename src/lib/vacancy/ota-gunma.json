@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "ota-gunma",
   "municipalityName": "太田市",
-  "asOf": "2026-11-11",
-  "fetchedAt": "2026-11-30",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "太田市「保育施設募集状況表」",
   "sourceUrl": "https://www.city.ota.gunma.jp/site/kosodate/1011.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.ota.gunma.jp/uploaded/attachment/44299.pdf"
+    "vacancy": "https://www.city.ota.gunma.jp/uploaded/attachment/44610.pdf"
   },
   "metrics": [
     "vacancy"
@@ -39,7 +39,7 @@
       "c": null,
       "vacancy": [
         0,
-        1,
+        2,
         0,
         0,
         0,
@@ -80,11 +80,11 @@
       "w": null,
       "c": null,
       "vacancy": [
+        1,
+        0,
+        0,
         0,
         1,
-        1,
-        1,
-        2,
         0
       ]
     },
@@ -94,7 +94,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        0,
+        1,
         0,
         0,
         0,
@@ -178,7 +178,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        0,
+        1,
         0,
         0,
         0,
@@ -234,10 +234,10 @@
       "w": null,
       "c": null,
       "vacancy": [
-        0,
-        0,
         1,
         0,
+        1,
+        1,
         0,
         0
       ]
@@ -262,7 +262,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        1,
+        0,
         0,
         0,
         0,
@@ -292,7 +292,7 @@
       "vacancy": [
         0,
         0,
-        1,
+        0,
         0,
         1,
         0
@@ -444,7 +444,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        0,
+        1,
         0,
         2,
         0,
@@ -486,7 +486,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        0,
+        2,
         0,
         0,
         0,
@@ -514,8 +514,8 @@
       "w": null,
       "c": null,
       "vacancy": [
+        0,
         1,
-        2,
         2,
         1,
         0,
@@ -528,7 +528,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        2,
+        1,
         0,
         1,
         2,

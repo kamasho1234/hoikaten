@@ -2,8 +2,8 @@
   "municipalitySlug": "chino",
   "municipalityName": "茅野市",
   "prefecture": "長野県",
-  "asOf": "2026-11-01",
-  "fetchedAt": "2026-11-30",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "茅野市「保育園等空き状況」",
   "sourceUrl": "https://www.city.chino.lg.jp/site/kids/1712.html",
   "sourceFiles": {
@@ -55,7 +55,7 @@
         "×",
         "○",
         "×",
-        "×",
+        "○",
         "○"
       ]
     },
@@ -119,8 +119,8 @@
       "symbols": [
         "×",
         "×",
-        "○",
         "×",
+        "○",
         "○",
         "○"
       ]
@@ -230,7 +230,7 @@
         "×",
         "×",
         "○",
-        "×",
+        "○",
         "○",
         "○"
       ]

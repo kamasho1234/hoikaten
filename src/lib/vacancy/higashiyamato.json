@@ -1,8 +1,8 @@
 {
   "municipalitySlug": "higashiyamato",
   "municipalityName": "東大和市",
-  "asOf": "2026-11-02",
-  "fetchedAt": "2026-11-15",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "東大和市「市内保育施設空き状況」",
   "sourceUrl": "https://www.city.higashiyamato.lg.jp/kosodatekyoiku/hoiku/1007370.html",
   "sourceFiles": {
@@ -110,12 +110,12 @@
       "w": null,
       "c": null,
       "vacancy": [
+        2,
         0,
-        0,
-        0,
-        5,
+        6,
         1,
-        1
+        1,
+        0
       ]
     },
     {
@@ -142,7 +142,7 @@
         0,
         0,
         0,
-        0,
+        1,
         0
       ]
     },
@@ -169,7 +169,7 @@
         0,
         0,
         0,
-        2,
+        0,
         0,
         0
       ]
@@ -273,8 +273,8 @@
       ]
     },
     {
-      "id": "こども学園(通常クラス)",
-      "name": "こども学園(通常クラス)",
+      "id": "こども学園",
+      "name": "こども学園",
       "w": null,
       "c": null,
       "vacancy": [
@@ -283,21 +283,7 @@
         0,
         3,
         5,
-        9
-      ]
-    },
-    {
-      "id": "こども学園(スタークラス)",
-      "name": "こども学園(スタークラス)",
-      "w": null,
-      "c": null,
-      "vacancy": [
-        null,
-        null,
-        null,
-        0,
-        0,
-        0
+        8
       ]
     },
     {
@@ -308,7 +294,7 @@
       "vacancy": [
         null,
         0,
-        1,
+        0,
         3,
         1,
         0
@@ -336,7 +322,7 @@
       "vacancy": [
         null,
         0,
-        0,
+        1,
         null,
         null,
         null

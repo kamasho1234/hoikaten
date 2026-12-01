@@ -2,12 +2,12 @@
   "municipalitySlug": "yamada-iwate",
   "municipalityName": "山田町",
   "prefecture": "岩手県",
-  "asOf": "2026-11-01",
-  "fetchedAt": "2026-11-29",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "山田町「町内保育施設年齢別空き状況」",
   "sourceUrl": "https://www.town.yamada.iwate.jp/docs/6313.html",
   "sourceFiles": {
-    "vacancy": "https://www.town.yamada.iwate.jp/fs/1/4/2/0/5/9/_/______________R8.11.1___.pdf"
+    "vacancy": "https://www.town.yamada.iwate.jp/fs/1/4/2/6/3/0/_/______________R8.12.1___.pdf"
   },
   "metrics": [
     "vacancy"
@@ -26,7 +26,7 @@
       "c": 0,
       "vacancy": [
         null,
-        null,
+        4,
         null,
         6,
         2,
@@ -84,9 +84,9 @@
         null,
         null,
         null,
-        1,
+        null,
         2,
-        1
+        null
       ]
     },
     {
@@ -96,8 +96,8 @@
       "c": 0,
       "vacancy": [
         3,
-        null,
-        null,
+        3,
+        1,
         10,
         15,
         15

@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "chikusei",
   "municipalityName": "筑西市",
-  "asOf": "2026-10-30",
-  "fetchedAt": "2026-11-29",
+  "asOf": "2026-11-30",
+  "fetchedAt": "2026-12-02",
   "sourceName": "筑西市「保育施設途中入所」の入所クラス別空き状況",
   "sourceUrl": "https://www.city.chikusei.lg.jp/kosodate/kyouiku-hoikushisetsu/page012441.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.chikusei.lg.jp/data/doc/1793346860_doc_428_0.pdf"
+    "vacancy": "https://www.city.chikusei.lg.jp/data/doc/1796023719_doc_428_0.pdf"
   },
   "metrics": [
     "symbol"
@@ -58,7 +58,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "△",
         "◎",
         "○",
         "◎"
@@ -79,7 +79,7 @@
       ],
       "symbols": [
         "△",
-        "×",
+        "△",
         "△",
         "×",
         "△",
@@ -144,7 +144,7 @@
         null
       ],
       "symbols": [
-        "○",
+        "△",
         "△",
         "◎",
         "○",
@@ -188,7 +188,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "×",
         "○",
@@ -232,7 +232,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "△",
         "◎",
         "◎",
@@ -386,9 +386,9 @@
         null
       ],
       "symbols": [
-        "○",
+        "×",
         "△",
-        "△",
+        "×",
         "△",
         "△",
         "◎"
@@ -412,7 +412,7 @@
         "×",
         "×",
         "△",
-        "○",
+        "◎",
         "△"
       ]
     },
@@ -474,10 +474,10 @@
         null
       ],
       "symbols": [
-        "○",
         "△",
         "△",
         "△",
+        "×",
         "△",
         "×"
       ]

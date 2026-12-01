@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "nagaoka",
   "municipalityName": "長岡市",
-  "asOf": "2026-11-01",
-  "fetchedAt": "2026-11-30",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "長岡市「保育園等空き状況」",
   "sourceUrl": "https://www.city.nagaoka.niigata.jp/kosodate/cate02/h29riyou.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.nagaoka.niigata.jp/kosodate/cate02/file/aki-r0811.pdf"
+    "vacancy": "https://www.city.nagaoka.niigata.jp/kosodate/cate02/file/aki-r0812.pdf"
   },
   "metrics": [
     "symbol"
@@ -78,7 +78,7 @@
         "×",
         "×",
         "△",
-        "△",
+        "×",
         "×"
       ]
     },
@@ -272,7 +272,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "×",
         "×",
@@ -691,7 +691,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "×",
         "×",
         "×",
@@ -800,7 +800,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "△",
         "×",
         "○",
@@ -888,10 +888,10 @@
         null
       ],
       "symbols": [
+        "△",
         "×",
         "×",
-        "×",
-        "○",
+        "△",
         "×",
         "△"
       ]
@@ -910,9 +910,9 @@
         null
       ],
       "symbols": [
-        "×",
         "△",
         "△",
+        "○",
         "×",
         "×",
         "×"
@@ -1000,7 +1000,7 @@
       "symbols": [
         "×",
         "×",
-        "△",
+        "×",
         "×",
         "×",
         "×"
@@ -1065,11 +1065,11 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "○",
         "○",
         "○",
-        "△"
+        "×"
       ]
     },
     {
@@ -1110,10 +1110,10 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "△",
         "○",
         "△",
-        "○"
+        "△"
       ]
     },
     {
@@ -1307,7 +1307,7 @@
       ],
       "symbols": [
         "×",
-        "○",
+        "△",
         "×",
         "△",
         "△",
@@ -1724,7 +1724,7 @@
         null
       ],
       "symbols": [
-        "○",
+        "△",
         "△",
         "△",
         "△",
@@ -1900,7 +1900,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "×",
         null,

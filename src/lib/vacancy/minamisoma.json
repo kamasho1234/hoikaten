@@ -2,12 +2,12 @@
   "municipalitySlug": "minamisoma",
   "municipalityName": "南相馬市",
   "prefecture": "福島県",
-  "asOf": "2026-11-01",
-  "fetchedAt": "2026-11-30",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "南相馬市「認可保育施設の空き状況・申込み状況」",
   "sourceUrl": "https://www.city.minamisoma.lg.jp/portal/childcare/shussan_kosodate/5/5838.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.minamisoma.lg.jp/material/files/group/42/akijoukyou11gatu.pdf"
+    "vacancy": "https://www.city.minamisoma.lg.jp/material/files/group/42/akijoukyou12gatu.pdf"
   },
   "metrics": [
     "vacancy",
@@ -29,9 +29,9 @@
         0,
         0,
         0,
-        2,
-        3,
-        7
+        4,
+        4,
+        8
       ],
       "waiting": [
         2,
@@ -56,7 +56,7 @@
         0
       ],
       "waiting": [
-        7,
+        10,
         0,
         1,
         0,
@@ -122,9 +122,9 @@
         0
       ],
       "waiting": [
-        7,
+        10,
         0,
-        3,
+        4,
         0,
         0,
         0
@@ -166,7 +166,7 @@
         0
       ],
       "waiting": [
-        7,
+        8,
         0,
         0,
         1,
@@ -183,7 +183,7 @@
         null,
         null,
         0,
-        3,
+        1,
         0,
         0
       ],
@@ -191,8 +191,8 @@
         null,
         null,
         0,
-        0,
-        0,
+        2,
+        1,
         0
       ]
     },
@@ -203,7 +203,7 @@
       "c": null,
       "vacancy": [
         0,
-        3,
+        1,
         0,
         null,
         null,
@@ -224,7 +224,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        3,
+        1,
         0,
         null,
         null,
@@ -232,7 +232,7 @@
         null
       ],
       "waiting": [
-        4,
+        5,
         0,
         null,
         null,
@@ -314,7 +314,7 @@
       "vacancy": [
         null,
         1,
-        0,
+        1,
         null,
         null,
         null
@@ -364,7 +364,7 @@
         null
       ],
       "waiting": [
-        0,
+        1,
         0,
         0,
         null,

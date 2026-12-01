@@ -1,8 +1,8 @@
 {
   "municipalitySlug": "chita",
   "municipalityName": "知多市",
-  "asOf": "2026-11-01",
-  "fetchedAt": "2026-11-01",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "知多市「市内保育所等 空き状況一覧」",
   "sourceUrl": "https://www.city.chita.lg.jp/docs/2023101600014/",
   "sourceFiles": {
@@ -13,7 +13,7 @@
   ],
   "subtitle": "2026年度の空き状況",
   "notes": [
-    "知多市は空き状況を人数ではなく記号で公表しています。これは2026年度分で、2026-11-01時点のものです。",
+    "知多市は空き状況を人数ではなく記号で公表しています。これは2026年度分で、2026-12-01時点のものです。",
     "公式の凡例は「空きあり○」「空き無し×」です。",
     "公式の表で空らんになっている年齢は「—」にしています。入所案内の保育年齢と照らして、その園がその年齢を受けていないことを確かめています（出典: https://www.city.chita.lg.jp/docs/2014020701876/file_contents/R8nyushoannai.pdf）。",
     "※公立保育所の０歳児から２歳児までについては、期間限定で入所できる場合があります。",
@@ -43,7 +43,7 @@
     {"id":"新舞子保育園","name":"新舞子保育園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","○","○","○"]},
     {"id":"八幡保育園","name":"八幡保育園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","○","○","×","×","○"]},
     {"id":"佐布里保育園","name":"佐布里保育園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","○","×"]},
-    {"id":"新知保育園","name":"新知保育園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","○","×","×","×","×"]},
+    {"id":"新知保育園","name":"新知保育園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","○","×","○","×","×"]},
     {"id":"新田保育園","name":"新田保育園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","○","○","○"]},
     {"id":"寺本保育園","name":"寺本保育園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":[null,"○","○","○","×","○"]},
     {"id":"つつじが丘保育園","name":"つつじが丘保育園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":[null,"×","○","×","○","○"]},

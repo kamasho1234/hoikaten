@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "shibata",
   "municipalityName": "新発田市",
-  "asOf": "2026-11-01",
-  "fetchedAt": "2026-11-30",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "新発田市「入園可能状況」",
   "sourceUrl": "https://www.city.shibata.lg.jp/kurashi/kosodate/youchien/1000847.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/000/847/r8.12.1.pdf"
+    "vacancy": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/000/847/r9.1.pdf"
   },
   "metrics": [
     "symbol"
@@ -187,7 +187,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "△",
         "○",
@@ -363,9 +363,9 @@
         null
       ],
       "symbols": [
-        "▲",
-        "▲",
-        "▲",
+        "×",
+        "×",
+        "×",
         null,
         null,
         null
@@ -388,7 +388,7 @@
         "×",
         "○",
         "×",
-        "△",
+        "○",
         "△",
         "×"
       ]
@@ -408,7 +408,7 @@
       ],
       "symbols": [
         "○",
-        "○",
+        "△",
         "△",
         "○",
         "○",
@@ -521,7 +521,7 @@
         "×",
         "×",
         "×",
-        "×",
+        "○",
         "×"
       ]
     },
@@ -539,10 +539,10 @@
         null
       ],
       "symbols": [
-        "△",
+        "▲",
         "○",
         "×",
-        "△",
+        "○",
         "×",
         "△"
       ]
@@ -696,8 +696,8 @@
         "×",
         "△",
         "×",
-        "△",
-        "△",
+        "×",
+        "×",
         "×"
       ]
     },

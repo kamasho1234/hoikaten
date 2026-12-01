@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "ome",
   "municipalityName": "青梅市",
-  "asOf": "2026-11-01",
-  "fetchedAt": "2026-11-30",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sourceName": "青梅市「保育施設募集状況」",
   "sourceUrl": "https://www.city.ome.tokyo.jp/soshiki/33/66858.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.ome.tokyo.jp/uploaded/attachment/82694.pdf"
+    "vacancy": "https://www.city.ome.tokyo.jp/uploaded/attachment/83194.pdf"
   },
   "metrics": [
     "vacancy"
@@ -237,12 +237,12 @@
       "w": null,
       "c": null,
       "vacancy": [
-        9,
+        8,
         3,
-        3,
+        2,
+        1,
         0,
-        0,
-        3
+        0
       ]
     },
     {
@@ -349,7 +349,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        6,
+        5,
         4,
         0,
         2,
@@ -377,7 +377,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        3,
+        2,
         4,
         2,
         4,
