@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "yahaba",
   "municipalityName": "矢巾町",
-  "asOf": "2026-10-30",
-  "fetchedAt": "2026-11-29",
+  "asOf": "2026-11-30",
+  "fetchedAt": "2026-12-03",
   "sourceName": "矢巾町「町内保育施設 空き状況」",
   "sourceUrl": "https://www.town.yahaba.iwate.jp/soshiki/kodomo/kenkoufukushi/17431403187800/",
   "sourceFiles": {
-    "vacancy": "https://www.town.yahaba.iwate.jp/yahabatown/015_kodomo/hoiku_nyuusyo/aki_R8/aki_R812.pdf"
+    "vacancy": "https://www.town.yahaba.iwate.jp/yahabatown/015_kodomo/hoiku_nyuusyo/aki_R8/aki_R901.pdf"
   },
   "metrics": [
     "symbol"
@@ -100,7 +100,7 @@
         "〇",
         "△",
         "〇",
-        "×",
+        "△",
         "〇"
       ]
     },
@@ -141,7 +141,7 @@
       ],
       "symbols": [
         "×",
-        "〇",
+        "△",
         "〇",
         "〇",
         "〇",
@@ -206,12 +206,12 @@
         null
       ],
       "symbols": [
-        "△",
-        "△",
+        "×",
+        "×",
         "×",
         "△",
-        "△",
-        "×"
+        "×",
+        "△"
       ]
     },
     {
@@ -250,7 +250,7 @@
         null
       ],
       "symbols": [
-        "×",
+        "△",
         "△",
         "〇",
         "×",
@@ -273,8 +273,8 @@
       ],
       "symbols": [
         "△",
+        "×",
         "△",
-        "〇",
         null,
         null,
         null
@@ -294,7 +294,7 @@
         null
       ],
       "symbols": [
-        "〇",
+        "△",
         "△",
         "×",
         null,
