@@ -1,8 +1,8 @@
 {
   "municipalitySlug": "kitakyushu",
   "municipalityName": "北九州市",
-  "asOf": "2026-11-30",
-  "fetchedAt": "2026-12-03",
+  "asOf": "2026-12-03",
+  "fetchedAt": "2026-12-04",
   "sourceName": "北九州市「保育所等の受入可能児童数」",
   "sourceUrl": "https://www.city.kitakyushu.lg.jp/contents/12100143.html",
   "sourceFiles": {
@@ -421,7 +421,7 @@
       "c": 0,
       "vacancy": [
         2,
-        0,
+        1,
         0,
         0,
         0,
@@ -434,8 +434,8 @@
       "w": 1,
       "c": 0,
       "vacancy": [
-        1,
         2,
+        0,
         0,
         0,
         0,

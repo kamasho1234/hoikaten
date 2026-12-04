@@ -3,11 +3,11 @@
   "municipalityName": "小松市",
   "prefecture": "石川県",
   "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-02",
+  "fetchedAt": "2026-12-04",
   "sourceName": "小松市「認定こども園・保育所・幼稚園空き状況」",
   "sourceUrl": "https://www.city.komatsu.lg.jp/soshiki/1030/4/10865.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.komatsu.lg.jp/material/files/group/60/20261201kodomoen.pdf"
+    "vacancy": "https://www.city.komatsu.lg.jp/material/files/group/60/20261201kodomoen2.pdf"
   },
   "metrics": [
     "symbol"
@@ -76,7 +76,7 @@
     {"id":"あらやこども園","name":"あらやこども園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["△","×","○","○","◎","◎"]},
     {"id":"わかばにしかるみこども園","name":"わかばにしかるみこども園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"中海こども園","name":"中海こども園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["△","△","△","×","×","×"]},
-    {"id":"蓮代寺こども園","name":"蓮代寺こども園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["△","△","○","×","×","×"]},
+    {"id":"蓮代寺こども園","name":"蓮代寺こども園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","△","○","×","×","×"]},
     {"id":"ちこう","name":"ちこう","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["△","△","△","△","△","×"]},
     {"id":"犬丸こども園","name":"犬丸こども園","w":null,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","△","×"]},
     {"id":"白江こども未来園","name":"白江こども未来園","w":null,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["△","△","×","△","△","×"]},

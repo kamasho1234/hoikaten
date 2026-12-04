@@ -2,8 +2,8 @@
   "municipalitySlug": "kasumigaura",
   "municipalityName": "かすみがうら市",
   "prefecture": "茨城県",
-  "asOf": "2026-08-28",
-  "fetchedAt": "2026-09-30",
+  "asOf": "2026-12-04",
+  "fetchedAt": "2026-12-04",
   "sourceName": "かすみがうら市「受入可能数」",
   "sourceUrl": "https://www.city.kasumigaura.lg.jp/page/page001666.html",
   "sourceFiles": {
@@ -42,7 +42,7 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        1,
+        0,
         0,
         5,
         0,
@@ -56,7 +56,7 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        1,
+        0,
         2,
         0,
         1,
@@ -72,10 +72,10 @@
       "vacancy": [
         0,
         0,
-        4,
+        3,
         5,
         1,
-        4
+        3
       ]
     },
     {
@@ -113,11 +113,11 @@
       "c": 1,
       "vacancy": [
         0,
+        1,
         2,
-        4,
         2,
-        3,
-        3
+        1,
+        1
       ]
     },
     {
@@ -127,7 +127,7 @@
       "c": 1,
       "vacancy": [
         2,
-        1,
+        0,
         3,
         2,
         0,
