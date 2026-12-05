@@ -2,7 +2,7 @@
   "municipalitySlug": "toyoake",
   "municipalityName": "豊明市",
   "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-04",
+  "fetchedAt": "2026-12-05",
   "sourceName": "豊明市「保育所等の空き状況」",
   "sourceUrl": "https://www.city.toyoake.lg.jp/15663.htm",
   "sourceFiles": {
@@ -81,7 +81,7 @@
         "×",
         "×",
         "×",
-        "△",
+        "×",
         "○"
       ]
     },
@@ -102,7 +102,7 @@
         "×",
         "△",
         "×",
-        "△",
+        "×",
         "×",
         "△"
       ]

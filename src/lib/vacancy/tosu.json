@@ -1,19 +1,19 @@
 {
   "municipalitySlug": "tosu",
   "municipalityName": "鳥栖市",
-  "asOf": "2026-11-04",
-  "fetchedAt": "2026-11-04",
+  "asOf": "2026-12-04",
+  "fetchedAt": "2026-12-05",
   "sourceName": "鳥栖市「保育所等の空き情報」",
   "sourceUrl": "https://www.city.tosu.lg.jp/soshiki/9/1055.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.tosu.lg.jp/uploaded/attachment/42358.pdf"
+    "vacancy": "https://www.city.tosu.lg.jp/uploaded/attachment/43002.pdf"
   },
   "metrics": [
     "symbol"
   ],
-  "subtitle": "2026年度12月入所分の空き状況",
+  "subtitle": "2026年度1月入所分の空き状況",
   "notes": [
-    "鳥栖市は空き状況を人数ではなく記号で公表しています。これは2026年度12月入所分で、2026-11-04時点のものです。",
+    "鳥栖市は空き状況を人数ではなく記号で公表しています。これは2026年度1月入所分で、2026-12-04時点のものです。",
     "この情報は保育所等の申し込みの参考にしていただくものです。入所をお約束するものではありません。",
     "多くの方が同様に入所申し込みをされるため、優先度の高い児童から入所調整を行います。",
     "保育士の配置状況や在園児の急な退園等により、空き状況は随時変動します。",
@@ -61,13 +61,13 @@
     }
   ],
   "facilities": [
-    {"id":"鳥栖市立保育所鳥栖いづみ園","name":"鳥栖市立保育所鳥栖いづみ園","w":0,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","○","○"]},
+    {"id":"鳥栖市立保育所鳥栖いづみ園","name":"鳥栖市立保育所鳥栖いづみ園","w":0,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","○"]},
     {"id":"鳥栖市立保育所小鳩園","name":"鳥栖市立保育所小鳩園","w":1,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","△"]},
     {"id":"虹の子保育園","name":"虹の子保育園","w":1,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
-    {"id":"あいりす保育園","name":"あいりす保育園","w":2,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","△","△","△"]},
+    {"id":"あいりす保育園","name":"あいりす保育園","w":2,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","△","×","×","×","×"]},
     {"id":"田代保育園","name":"田代保育園","w":2,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
-    {"id":"やよいが丘保育園","name":"やよいが丘保育園","w":3,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","△","×","×","×","×"]},
-    {"id":"弥生が丘あんじゅ保育園","name":"弥生が丘あんじゅ保育園","w":3,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","△","×","△","△","△"]},
+    {"id":"やよいが丘保育園","name":"やよいが丘保育園","w":3,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
+    {"id":"弥生が丘あんじゅ保育園","name":"弥生が丘あんじゅ保育園","w":3,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["△","×","×","△","△","△"]},
     {"id":"鳥栖市立保育所白鳩園","name":"鳥栖市立保育所白鳩園","w":4,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"レインボー保育園","name":"レインボー保育園","w":5,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"かなさ保育園","name":"かなさ保育園","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
@@ -81,7 +81,7 @@
     {"id":"布津原幼稚園","name":"布津原幼稚園","w":6,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"めぐみ保育園","name":"めぐみ保育園","w":7,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","△","×","×","×","×"]},
     {"id":"鳥栖双葉保育園※2","name":"鳥栖双葉保育園※2","w":9,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
-    {"id":"あさひ幼稚園","name":"あさひ幼稚園","w":7,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","△","△","△"]},
+    {"id":"あさひ幼稚園","name":"あさひ幼稚園","w":7,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","△","×","△"]},
     {"id":"弥生が丘マイトリー幼稚園","name":"弥生が丘マイトリー幼稚園","w":3,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":[null,"△","×","○","×","×"]},
     {"id":"つながり保育園（小A）","name":"つながり保育園（小A）","w":1,"c":2,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×",null,null,null]},
     {"id":"小規模保育所こどもかん（小A)","name":"小規模保育所こどもかん（小A)","w":0,"c":2,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×",null,null,null]},

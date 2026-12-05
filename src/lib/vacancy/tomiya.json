@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "tomiya",
   "municipalityName": "富谷市",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-04",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2026-12-05",
   "sourceName": "富谷市「利用調整前の入所可能数状況」",
   "sourceUrl": "https://www.tomiya-city.miyagi.jp/kosodate/hoiku/65f0ff3e05c1474d96fb7ed92e411c2d90b86257.html",
   "sourceFiles": {
-    "vacancy": "https://www.tomiya-city.miyagi.jp/uploads/pdf/b7faeac0a7b06ebc4df73aab1137ea363e84ec2d.pdf"
+    "vacancy": "https://www.tomiya-city.miyagi.jp/uploads/pdf/fb46f3bc72b4f863c19888e927c264ad3cbca320.pdf"
   },
   "metrics": [
     "symbol"
@@ -84,7 +84,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "△",
         "△",
         "△",
         "×"
@@ -131,7 +131,7 @@
         "×",
         "○",
         "○",
-        "△"
+        "×"
       ]
     },
     {
@@ -219,7 +219,7 @@
         "×",
         "△",
         "×",
-        "△"
+        "×"
       ]
     },
     {
@@ -412,8 +412,8 @@
         null
       ],
       "symbols": [
-        "×",
-        "×",
+        "△",
+        "△",
         "×",
         null,
         null,
@@ -457,7 +457,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "×",
         null,
         null,
