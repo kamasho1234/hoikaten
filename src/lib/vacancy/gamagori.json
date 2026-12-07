@@ -2,12 +2,12 @@
   "municipalitySlug": "gamagori",
   "municipalityName": "蒲郡市",
   "prefecture": "愛知県",
-  "asOf": "2026-11-06",
-  "fetchedAt": "2026-12-06",
+  "asOf": "2026-12-07",
+  "fetchedAt": "2026-12-07",
   "sourceName": "蒲郡市「市内保育園・こども園 空き状況」",
   "sourceUrl": "https://www.city.gamagori.lg.jp/site/subsite-kosodate/nyuuennkizyun.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.gamagori.lg.jp/uploaded/attachment/119964.pdf"
+    "vacancy": "https://www.city.gamagori.lg.jp/uploaded/attachment/120448.pdf"
   },
   "metrics": [
     "symbol"
@@ -118,7 +118,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "△",
         "×",
         "×",
         "×"
@@ -139,7 +139,7 @@
       ],
       "symbols": [
         "×",
-        "×",
+        "△",
         "×",
         "×",
         "△",
@@ -227,8 +227,8 @@
       ],
       "symbols": [
         "×",
-        "×",
         "△",
+        "×",
         "×",
         "×",
         "×"
@@ -249,7 +249,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "×",
         "×",
         "〇",
@@ -358,9 +358,9 @@
         null
       ],
       "symbols": [
-        "△",
         "×",
-        "△",
+        "×",
+        "×",
         "×",
         "×",
         "×"
@@ -403,7 +403,7 @@
       ],
       "symbols": [
         "×",
-        "×",
+        "△",
         "△",
         "×",
         "×",

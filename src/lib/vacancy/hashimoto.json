@@ -1,8 +1,8 @@
 {
   "municipalitySlug": "hashimoto",
   "municipalityName": "橋本市",
-  "asOf": "2026-11-04",
-  "fetchedAt": "2026-12-06",
+  "asOf": "2026-12-03",
+  "fetchedAt": "2026-12-07",
   "sourceName": "橋本市「保育園・こども園（2・3号認定）の空き状況」",
   "sourceUrl": "https://www.city.hashimoto.lg.jp/guide/kenko_fukushibu/kodomo/hoiku/22382.html",
   "sourceFiles": {
@@ -119,7 +119,7 @@
       "symbols": [
         "×",
         "×",
-        "▲",
+        "×",
         "×",
         "×",
         "×"
@@ -184,8 +184,8 @@
       ],
       "symbols": [
         "×",
-        "▲",
-        "○",
+        "×",
+        "×",
         "×",
         "×",
         "×"

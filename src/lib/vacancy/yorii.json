@@ -2,8 +2,8 @@
   "municipalitySlug": "yorii",
   "municipalityName": "寄居町",
   "prefecture": "埼玉県",
-  "asOf": "2026-11-05",
-  "fetchedAt": "2026-12-06",
+  "asOf": "2026-12-07",
+  "fetchedAt": "2026-12-07",
   "sourceName": "寄居町「保育所（園）等 受入可能状況」",
   "sourceUrl": "https://www.town.yorii.saitama.jp/soshiki/07/ukeiremikomi.html",
   "sourceFiles": {
@@ -47,7 +47,7 @@
         0,
         0,
         0,
-        0,
+        1,
         0
       ]
     },
@@ -76,7 +76,7 @@
         1,
         1,
         0,
-        0
+        1
       ]
     },
     {
