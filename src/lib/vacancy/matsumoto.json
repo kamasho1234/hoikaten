@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "matsumoto",
   "municipalityName": "松本市",
-  "asOf": "2026-11-06",
-  "fetchedAt": "2026-12-07",
+  "asOf": "2026-12-08",
+  "fetchedAt": "2026-12-08",
   "sourceName": "松本市「途中入園 空き状況」",
   "sourceUrl": "https://www.city.matsumoto.nagano.jp/site/kosodate/55781.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.matsumoto.nagano.jp/uploaded/attachment/136317.pdf"
+    "vacancy": "https://www.city.matsumoto.nagano.jp/uploaded/attachment/137525.pdf"
   },
   "metrics": [
     "symbol"
@@ -79,7 +79,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "△",
         "×",
         "〇",
         "〇"
@@ -167,7 +167,7 @@
       "symbols": [
         "×",
         "×",
-        "△",
+        "×",
         "△",
         "〇",
         "〇"
@@ -319,8 +319,8 @@
         null
       ],
       "symbols": [
-        "△",
-        "△",
+        "×",
+        "×",
         "×",
         "×",
         "〇",
@@ -671,8 +671,8 @@
         null
       ],
       "symbols": [
-        "×",
-        "×",
+        "△",
+        "△",
         "×",
         "×",
         "〇",
@@ -1089,7 +1089,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "×",
         "△",
@@ -1157,7 +1157,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "△",
         "〇",
         "△",
         "△"
@@ -1354,7 +1354,7 @@
       ],
       "symbols": [
         null,
-        "〇",
+        "△",
         "〇",
         "×",
         "〇",
@@ -1465,7 +1465,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "△",
         null,
         null,
         null
@@ -1531,7 +1531,7 @@
       "symbols": [
         "×",
         "×",
-        "△",
+        "×",
         null,
         null,
         null
@@ -1684,7 +1684,7 @@
       ],
       "symbols": [
         "×",
-        "×",
+        "△",
         "〇",
         null,
         null,
@@ -1728,7 +1728,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "〇",
         null,
         null,
@@ -1793,9 +1793,9 @@
         null
       ],
       "symbols": [
-        "△",
-        "△",
-        "△",
+        "×",
+        "×",
+        "×",
         null,
         null,
         null
