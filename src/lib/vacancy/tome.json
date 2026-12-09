@@ -2,12 +2,12 @@
   "municipalitySlug": "tome",
   "municipalityName": "登米市",
   "prefecture": "宮城県",
-  "asOf": "2026-11-20",
-  "fetchedAt": "2026-12-08",
+  "asOf": "2026-12-04",
+  "fetchedAt": "2026-12-09",
   "sourceName": "登米市「市内保育施設空き状況一覧」",
   "sourceUrl": "https://www.city.tome.miyagi.jp/kosodateshien/kurashi/fukushi/jido/hoikusyo/r8hoikusyo.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.tome.miyagi.jp/kosodateshien/kurashi/fukushi/jido/hoikusyo/documents/r081120akijyoukyouitirann.pdf"
+    "vacancy": "https://www.city.tome.miyagi.jp/kosodateshien/kurashi/fukushi/jido/hoikusyo/documents/r081204akijyoukyouitirann.pdf"
   },
   "metrics": [
     "vacancy"
@@ -30,7 +30,7 @@
       "w": null,
       "c": 0,
       "vacancy": [
-        1,
+        0,
         0,
         6,
         3,
@@ -188,7 +188,7 @@
         1,
         0,
         0,
-        1,
+        0,
         0
       ]
     },
@@ -212,8 +212,8 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        1,
-        1,
+        0,
+        0,
         0,
         0,
         0,
@@ -226,8 +226,8 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        1,
-        4,
+        0,
+        3,
         8,
         1,
         6,
@@ -240,7 +240,7 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        5,
+        4,
         2,
         2,
         2,
@@ -254,7 +254,7 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        1,
+        0,
         3,
         0,
         1,
@@ -366,7 +366,7 @@
       "w": null,
       "c": 2,
       "vacancy": [
-        4,
+        0,
         1,
         0,
         0,
@@ -422,7 +422,7 @@
       "w": null,
       "c": 2,
       "vacancy": [
-        2,
+        1,
         2,
         0,
         0,
@@ -436,7 +436,7 @@
       "w": null,
       "c": 2,
       "vacancy": [
-        2,
+        0,
         0,
         0,
         0,

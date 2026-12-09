@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "nakagawa",
   "municipalityName": "那珂川市",
-  "asOf": "2026-11-09",
-  "fetchedAt": "2026-12-08",
+  "asOf": "2026-12-07",
+  "fetchedAt": "2026-12-09",
   "sourceName": "那珂川市「認可保育施設等審査状況一覧」",
   "sourceUrl": "https://www.city.nakagawa.lg.jp/site/nobinobi/8nenndoshinnsazyoukyou.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.nakagawa.lg.jp/uploaded/attachment/34089.pdf"
+    "vacancy": "https://www.city.nakagawa.lg.jp/uploaded/attachment/34329.pdf"
   },
   "metrics": [
     "symbol"
@@ -181,7 +181,7 @@
         "×",
         "×",
         "×",
-        "○",
+        "×",
         "×",
         "×"
       ]
@@ -200,9 +200,9 @@
         null
       ],
       "symbols": [
+        "×",
         "○",
-        "○",
-        "○",
+        "×",
         "×",
         "×",
         "×"

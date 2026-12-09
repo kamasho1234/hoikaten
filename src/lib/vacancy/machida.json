@@ -2,11 +2,11 @@
   "municipalitySlug": "machida",
   "municipalityName": "町田市",
   "asOf": "2027-01-01",
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-09",
   "sourceName": "町田市「入園募集人数一覧」",
   "sourceUrl": "https://kosodate-machida.tokyo.jp/soshiki/4/3/nyuuen/hoiku/202604/14186.html",
   "sourceFiles": {
-    "vacancy": "https://kosodate-machida.tokyo.jp/material/files/group/7/boshu2701_1.pdf"
+    "vacancy": "https://kosodate-machida.tokyo.jp/material/files/group/7/boshu2701_2.pdf"
   },
   "metrics": [
     "vacancy"
@@ -83,7 +83,7 @@
     {"id":"南-こうりん保育園","name":"こうりん保育園","w":3,"c":0,"vacancy":[null,null,null,null,2,null]},
     {"id":"南-市立金森保育園","name":"市立金森保育園","w":3,"c":0,"vacancy":[null,null,null,null,null,null]},
     {"id":"南-ねむの木保育園","name":"ねむの木保育園","w":3,"c":0,"vacancy":[null,null,null,null,null,null]},
-    {"id":"南-町田南保育園","name":"町田南保育園","w":3,"c":0,"vacancy":[null,null,null,2,null,null]},
+    {"id":"南-町田南保育園","name":"町田南保育園","w":3,"c":0,"vacancy":[null,null,1,2,null,null]},
     {"id":"南-高ヶ坂保育園","name":"高ヶ坂保育園","w":3,"c":0,"vacancy":[null,null,1,null,1,null]},
     {"id":"南-高ヶ坂ふたば保育園","name":"高ヶ坂ふたば保育園","w":3,"c":0,"vacancy":[null,null,null,null,null,null]},
     {"id":"南-成瀬くりの家保育園","name":"成瀬くりの家保育園","w":3,"c":0,"vacancy":[null,null,null,null,null,null]},
