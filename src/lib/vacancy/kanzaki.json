@@ -2,12 +2,12 @@
   "municipalitySlug": "kanzaki",
   "municipalityName": "神埼市",
   "prefecture": "佐賀県",
-  "asOf": "2026-11-05",
-  "fetchedAt": "2026-12-09",
+  "asOf": "2026-12-03",
+  "fetchedAt": "2026-12-11",
   "sourceName": "神埼市「保育施設（2号・3号）入所可能状況一覧表」",
   "sourceUrl": "https://www.city.kanzaki.saga.jp/main/19386.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.kanzaki.saga.jp/site_files/file/2026/202611/6aed3b72f24e96yhFf54c.pdf"
+    "vacancy": "https://www.city.kanzaki.saga.jp/site_files/file/2026/202612/6b18c2bb2f333Sqat4QbZ.pdf"
   },
   "metrics": [
     "symbol"
@@ -68,7 +68,7 @@
       ],
       "symbols": [
         "×",
-        "〇",
+        "×",
         "×",
         "×",
         "〇",
@@ -158,7 +158,7 @@
         "×",
         "×",
         "×",
-        "〇",
+        "×",
         "×",
         "×"
       ]
