@@ -2,12 +2,12 @@
   "municipalitySlug": "nishihara-okinawa",
   "municipalityName": "西原町",
   "prefecture": "沖縄県",
-  "asOf": "2026-11-10",
-  "fetchedAt": "2026-12-11",
+  "asOf": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "sourceName": "西原町「保育所等の空き状況」",
   "sourceUrl": "https://www.town.nishihara.okinawa.jp/soshiki/8/9559.html",
   "sourceFiles": {
-    "vacancy": "https://www.town.nishihara.okinawa.jp/uploaded/life/16825_28903_misc.pdf"
+    "vacancy": "https://www.town.nishihara.okinawa.jp/uploaded/life/17189_29661_misc.pdf"
   },
   "metrics": [
     "vacancy"
@@ -131,7 +131,7 @@
         0,
         0,
         0,
-        1,
+        2,
         0,
         0
       ]
@@ -172,7 +172,7 @@
       "vacancy": [
         0,
         3,
-        3,
+        2,
         0,
         0,
         0
@@ -231,7 +231,7 @@
         0,
         0,
         0,
-        1
+        0
       ]
     },
     {
@@ -257,9 +257,9 @@
         0,
         0,
         0,
-        1,
+        2,
         0,
-        9
+        10
       ]
     },
     {

@@ -2,8 +2,8 @@
   "municipalitySlug": "yamagata-nagano",
   "municipalityName": "山形村",
   "prefecture": "長野県",
-  "asOf": "2026-11-11",
-  "fetchedAt": "2026-12-11",
+  "asOf": "2026-12-11",
+  "fetchedAt": "2026-12-12",
   "sourceName": "山形村「保育園入所案内」",
   "sourceUrl": "https://www.vill.yamagata.nagano.jp/docs/317498.html",
   "sourceFiles": {
@@ -73,8 +73,8 @@
       ],
       "symbols": [
         "△",
-        "○",
-        "○",
+        "△",
+        "×",
         "○",
         "○",
         "△"
