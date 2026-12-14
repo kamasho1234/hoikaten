@@ -1,8 +1,8 @@
 {
   "municipalitySlug": "kitanagoya",
   "municipalityName": "北名古屋市",
-  "asOf": "2026-12-11",
-  "fetchedAt": "2026-12-13",
+  "asOf": "2026-12-14",
+  "fetchedAt": "2026-12-15",
   "sourceName": "北名古屋市「令和8年度保育施設空き状況」",
   "sourceUrl": "https://www.city.kitanagoya.lg.jp/kosodate/azukeru/1002322/1007088.html",
   "sourceFiles": {
@@ -36,7 +36,7 @@
         0,
         1,
         10,
-        0,
+        1,
         10
       ]
     },
@@ -106,7 +106,7 @@
         0,
         3,
         0,
-        12,
+        11,
         9
       ]
     },
@@ -175,7 +175,7 @@
         null,
         0,
         1,
-        0,
+        1,
         5,
         5
       ]
@@ -189,9 +189,9 @@
         0,
         0,
         0,
+        1,
         0,
-        0,
-        1
+        0
       ]
     },
     {
@@ -215,7 +215,7 @@
       "c": 2,
       "vacancy": [
         0,
-        0,
+        1,
         0,
         null,
         null,
