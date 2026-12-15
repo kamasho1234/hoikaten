@@ -2,12 +2,12 @@
   "municipalitySlug": "samukawa",
   "municipalityName": "寒川町",
   "prefecture": "神奈川県",
-  "asOf": "2026-11-12",
-  "fetchedAt": "2026-12-15",
+  "asOf": "2026-12-15",
+  "fetchedAt": "2026-12-16",
   "sourceName": "寒川町「入所審査後の空き状況」",
   "sourceUrl": "https://www.town.samukawa.kanagawa.jp/soshiki/manabi/hoikuyochien/hoikuyochien/info/hoikujyoyoutiennnado/hoikujyonado/13992.html",
   "sourceFiles": {
-    "vacancy": "https://www.town.samukawa.kanagawa.jp/material/files/group/56/R812_akijyoukyou.pdf"
+    "vacancy": "https://www.town.samukawa.kanagawa.jp/material/files/group/56/R91akijyoukyou.pdf"
   },
   "metrics": [
     "symbol"
