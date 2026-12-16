@@ -2,12 +2,12 @@
   "municipalitySlug": "uwajima",
   "municipalityName": "宇和島市",
   "prefecture": "愛媛県",
-  "asOf": "2026-10-01",
+  "asOf": "2026-12-01",
   "fetchedAt": "2026-12-16",
   "sourceName": "宇和島市「受入可能状況（2・3号）」",
   "sourceUrl": "https://www.city.uwajima.ehime.jp/site/hoikunet/hoikunintei2.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.uwajima.ehime.jp/uploaded/attachment/70219.pdf"
+    "vacancy": "https://www.city.uwajima.ehime.jp/uploaded/attachment/70595.pdf"
   },
   "metrics": [
     "symbol"
@@ -83,7 +83,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "○",
         "○",
         "○",
@@ -238,8 +238,8 @@
       ],
       "symbols": [
         "×",
-        "×",
         "○",
+        "×",
         "○",
         "×",
         "○"
@@ -284,7 +284,7 @@
         "×",
         "×",
         "×",
-        "○",
+        "×",
         "×",
         "×"
       ]
@@ -326,10 +326,10 @@
       ],
       "symbols": [
         "△",
-        "○",
-        "○",
-        "○",
         "△",
+        "△",
+        "○",
+        "○",
         "○"
       ]
     },
@@ -350,9 +350,9 @@
         "×",
         "×",
         "×",
-        "△",
         "×",
-        "△"
+        "×",
+        "×"
       ]
     },
     {
@@ -458,7 +458,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "×",
         "△",
         "△",

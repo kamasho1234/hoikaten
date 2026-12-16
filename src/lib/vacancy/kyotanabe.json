@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "kyotanabe",
   "municipalityName": "京田辺市",
-  "asOf": "2026-11-01",
+  "asOf": "2026-12-16",
   "fetchedAt": "2026-12-16",
   "sourceName": "京田辺市「保育所等入所（転所）調整結果」",
   "sourceUrl": "https://www.city.kyotanabe.lg.jp/kosodate/0000023461.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.kyotanabe.lg.jp/kosodate/cmsfiles/contents/0000023/23461/11gatsutyouseikekka.pdf"
+    "vacancy": "https://www.city.kyotanabe.lg.jp/kosodate/cmsfiles/contents/0000023/23461/12gatsutyouseikekka2.pdf"
   },
   "metrics": [
     "vacancy"
@@ -31,7 +31,7 @@
       "c": 0,
       "vacancy": [
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -45,8 +45,8 @@
       "c": 1,
       "vacancy": [
         0,
-        1,
-        1,
+        0,
+        2,
         0,
         0,
         0
@@ -88,7 +88,7 @@
       "vacancy": [
         0,
         0,
-        1,
+        0,
         0,
         0,
         0
@@ -114,7 +114,7 @@
       "w": null,
       "c": 2,
       "vacancy": [
-        1,
+        0,
         0,
         0,
         null,
@@ -128,7 +128,7 @@
       "w": null,
       "c": 2,
       "vacancy": [
-        0,
+        1,
         0,
         0,
         null,
@@ -200,7 +200,7 @@
       "vacancy": [
         0,
         0,
-        1,
+        0,
         0,
         0,
         0

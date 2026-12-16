@@ -2,7 +2,7 @@
   "municipalitySlug": "miyako",
   "municipalityName": "宮古市",
   "prefecture": "岩手県",
-  "asOf": "2026-11-01",
+  "asOf": "2026-12-01",
   "fetchedAt": "2026-12-16",
   "sourceName": "宮古市「保育施設の年齢別空き状況」",
   "sourceUrl": "https://www.city.miyako.iwate.jp/gyosei/soshiki/kodomokatei_center/3/4_1/10552.html",
@@ -156,7 +156,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "×",
         "×",
         "×",
@@ -199,9 +199,9 @@
         null
       ],
       "symbols": [
-        "×",
-        "×",
-        "×",
+        "△",
+        "△",
+        "△",
         "○",
         "○",
         "○"
@@ -221,7 +221,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "△",
         "△",
         "◎",
@@ -246,7 +246,7 @@
         "×",
         "×",
         "△",
-        "×",
+        "△",
         "△",
         "△"
       ]
@@ -375,8 +375,8 @@
         null
       ],
       "symbols": [
-        "△",
         "×",
+        "△",
         "×",
         null,
         null,
@@ -419,7 +419,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "×",
         "×",
@@ -529,9 +529,9 @@
         null
       ],
       "symbols": [
-        "○",
         "△",
-        "×",
+        "△",
+        "△",
         null,
         null,
         null
@@ -573,8 +573,8 @@
         null
       ],
       "symbols": [
-        "△",
-        "△",
+        "○",
+        "○",
         "×",
         null,
         null,
@@ -661,9 +661,9 @@
         null
       ],
       "symbols": [
-        "△",
-        "△",
-        "△",
+        "×",
+        "×",
+        "×",
         null,
         null,
         null

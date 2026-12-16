@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "ishigaki",
   "municipalityName": "石垣市",
-  "asOf": "2026-11-19",
+  "asOf": "2026-12-16",
   "fetchedAt": "2026-12-16",
   "sourceName": "石垣市「認定こども園・保育所等空き状況」",
   "sourceUrl": "https://www.city.ishigaki.okinawa.jp/kurashi_gyosei/kosodate_kyoiku/hoikusho/10847.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.ishigaki.okinawa.jp/material/files/group/22/202612_ukeire.pdf"
+    "vacancy": "https://www.city.ishigaki.okinawa.jp/material/files/group/22/202701_ukeire.pdf"
   },
   "metrics": [
     "vacancy"
@@ -34,52 +34,10 @@
       "c": 0,
       "vacancy": [
         null,
-        1,
-        2,
-        2,
-        null,
-        null
-      ]
-    },
-    {
-      "id": "あいの保育園",
-      "name": "あいの保育園",
-      "w": null,
-      "c": 1,
-      "vacancy": [
-        null,
-        1,
-        null,
-        null,
-        null,
-        null
-      ]
-    },
-    {
-      "id": "エンゼル保育園",
-      "name": "エンゼル保育園",
-      "w": null,
-      "c": 1,
-      "vacancy": [
-        null,
-        1,
-        null,
-        null,
-        null,
-        null
-      ]
-    },
-    {
-      "id": "みやら保育園",
-      "name": "みやら保育園",
-      "w": null,
-      "c": 1,
-      "vacancy": [
-        null,
-        null,
-        1,
         null,
         2,
+        2,
+        null,
         null
       ]
     },
@@ -89,26 +47,12 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        null,
         1,
-        4,
+        1,
+        2,
         1,
         1,
         1
-      ]
-    },
-    {
-      "id": "海邦保育園",
-      "name": "海邦保育園",
-      "w": null,
-      "c": 1,
-      "vacancy": [
-        null,
-        null,
-        null,
-        1,
-        null,
-        null
       ]
     },
     {
@@ -121,8 +65,8 @@
         null,
         null,
         1,
-        2,
-        2
+        1,
+        1
       ]
     },
     {
@@ -148,6 +92,20 @@
         null,
         1,
         null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "やいまぬふぁ",
+      "name": "やいまぬふぁ",
+      "w": null,
+      "c": 2,
+      "vacancy": [
+        null,
+        null,
+        2,
         null,
         null,
         null
@@ -197,6 +155,20 @@
     },
     {
       "id": "〃（2号・3号）",
+      "name": "〃（2号・3号）",
+      "w": null,
+      "c": 4,
+      "vacancy": [
+        null,
+        1,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "〃（2号・3号）#2",
       "name": "〃（2号・3号）",
       "w": null,
       "c": 4,
