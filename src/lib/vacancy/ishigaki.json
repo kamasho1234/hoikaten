@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "ishigaki",
   "municipalityName": "石垣市",
-  "asOf": "2026-12-16",
-  "fetchedAt": "2026-12-16",
+  "asOf": "2026-12-17",
+  "fetchedAt": "2026-12-17",
   "sourceName": "石垣市「認定こども園・保育所等空き状況」",
   "sourceUrl": "https://www.city.ishigaki.okinawa.jp/kurashi_gyosei/kosodate_kyoiku/hoikusho/10847.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.ishigaki.okinawa.jp/material/files/group/22/202701_ukeire.pdf"
+    "vacancy": "https://www.city.ishigaki.okinawa.jp/material/files/group/22/202701_syuseiukeire.pdf"
   },
   "metrics": [
     "vacancy"
@@ -47,7 +47,7 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        1,
+        null,
         1,
         2,
         1,

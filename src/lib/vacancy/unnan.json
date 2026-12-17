@@ -2,12 +2,12 @@
   "municipalitySlug": "unnan",
   "municipalityName": "雲南市",
   "prefecture": "島根県",
-  "asOf": "2026-11-16",
-  "fetchedAt": "2026-12-16",
+  "asOf": "2026-12-17",
+  "fetchedAt": "2026-12-17",
   "sourceName": "雲南市「入所可能状況（見込み）」",
   "sourceUrl": "https://www.city.unnan.shimane.jp/unnan/kosodate/azukeru/exception0201.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.unnan.shimane.jp/unnan/kosodate/azukeru/files/R8nyuusyokaouzyoukyou1113.pdf"
+    "vacancy": "https://www.city.unnan.shimane.jp/unnan/kosodate/azukeru/files/R8nyuusyokaouzyoukyou1216.pdf"
   },
   "metrics": [
     "symbol"
@@ -482,7 +482,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "△",
         "△",
         "△",
@@ -504,11 +504,11 @@
         null
       ],
       "symbols": [
-        "〇",
-        "〇",
-        "〇",
-        "〇",
-        "〇",
+        "△",
+        "△",
+        "△",
+        "△",
+        "△",
         null
       ]
     },
@@ -592,7 +592,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "〇",
         "△",
