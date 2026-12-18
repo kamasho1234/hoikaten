@@ -2,12 +2,12 @@
   "municipalitySlug": "shinshiro",
   "municipalityName": "新城市",
   "prefecture": "愛知県",
-  "asOf": "2026-11-24",
-  "fetchedAt": "2026-12-17",
+  "asOf": "2026-12-15",
+  "fetchedAt": "2026-12-18",
   "sourceName": "新城市「市内こども園途中入園 空き状況」",
   "sourceUrl": "https://www.city.shinshiro.lg.jp/kosodate/kodomoen/kodomoenakizyoukyou.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.shinshiro.lg.jp/kosodate/kodomoen/kodomoenakizyoukyou.files/kodomoen11akijoukyou.pdf"
+    "vacancy": "https://www.city.shinshiro.lg.jp/kosodate/kodomoen/kodomoenakizyoukyou.files/kodomoen12akijoukyou.pdf"
   },
   "metrics": [
     "symbol"
@@ -317,7 +317,7 @@
       ],
       "symbols": [
         null,
-        "△",
+        "×",
         "△",
         "○",
         "○",

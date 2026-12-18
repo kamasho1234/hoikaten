@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "noda",
   "municipalityName": "野田市",
-  "asOf": "2026-11-19",
-  "fetchedAt": "2026-12-17",
+  "asOf": "2026-12-17",
+  "fetchedAt": "2026-12-18",
   "sourceName": "野田市「施設別受入れ予想」",
   "sourceUrl": "https://www.city.noda.chiba.jp/kurashi/kosodate/hoiku/1008260.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/008/260/901ukeire2.PDF"
+    "vacancy": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/008/260/0902ukeire.pdf"
   },
   "metrics": [
     "symbol"
@@ -190,7 +190,7 @@
       "symbols": [
         "×",
         "×",
-        "▲",
+        "×",
         "×",
         "×",
         "×"
@@ -210,9 +210,9 @@
         null
       ],
       "symbols": [
-        "▲",
         "×",
-        "▲",
+        "×",
+        "×",
         "×",
         "×",
         "×"
@@ -390,7 +390,7 @@
         "×",
         "×",
         "▲",
-        "×",
+        "▲",
         "▲"
       ]
     },
@@ -454,7 +454,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "▲",
         "×",
         "×",
         "×"
@@ -541,7 +541,7 @@
       ],
       "symbols": [
         "×",
-        "×",
+        "▲",
         "×",
         "▲",
         "×",
@@ -608,7 +608,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "▲",
         "×",
         "×",
         "×"
