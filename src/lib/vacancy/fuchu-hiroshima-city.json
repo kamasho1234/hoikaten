@@ -2,12 +2,12 @@
   "municipalitySlug": "fuchu-hiroshima-city",
   "municipalityName": "府中市（広島県）",
   "prefecture": "広島県",
-  "asOf": "2026-11-20",
-  "fetchedAt": "2026-12-19",
+  "asOf": "2026-12-20",
+  "fetchedAt": "2026-12-20",
   "sourceName": "府中市「保育所等空き状況」",
   "sourceUrl": "https://www.city.fuchu.hiroshima.jp/life_scene/nyuen_nyugaku/nyuen/2287.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.fuchu.hiroshima.jp/material/files/group/39/akizyoukyou1.pdf"
+    "vacancy": "https://www.city.fuchu.hiroshima.jp/material/files/group/39/akizyoukyou2.pdf"
   },
   "metrics": [
     "symbol"
@@ -160,7 +160,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "△",
         "○",
@@ -182,9 +182,9 @@
         null
       ],
       "symbols": [
+        "×",
         "△",
-        "×",
-        "×",
+        "△",
         "△",
         "△",
         "△"
@@ -271,8 +271,8 @@
       ],
       "symbols": [
         "×",
-        "△",
-        "△",
+        "×",
+        "×",
         null,
         null,
         null
