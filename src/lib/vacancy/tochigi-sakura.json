@@ -2,12 +2,12 @@
   "municipalitySlug": "tochigi-sakura",
   "municipalityName": "さくら市",
   "prefecture": "栃木県",
-  "asOf": "2026-11-16",
-  "fetchedAt": "2026-12-20",
+  "asOf": "2026-12-18",
+  "fetchedAt": "2026-12-21",
   "sourceName": "さくら市「保育施設ごとの空き状況」",
   "sourceUrl": "https://www.city.tochigi-sakura.lg.jp/education/000037/000224/p002352.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6afad165a7743.pdf"
+    "vacancy": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6b24cca48905d.pdf"
   },
   "metrics": [
     "symbol"
@@ -53,7 +53,7 @@
         null
       ],
       "symbols": [
-        "×",
+        "△",
         "×",
         "×",
         "×",
@@ -274,8 +274,8 @@
       ],
       "symbols": [
         "×",
-        "△",
-        "△",
+        "×",
+        "×",
         null,
         null,
         null
@@ -361,7 +361,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "○",
         "×",

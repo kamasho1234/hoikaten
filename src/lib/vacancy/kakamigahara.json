@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "kakamigahara",
   "municipalityName": "各務原市",
-  "asOf": "2026-11-20",
-  "fetchedAt": "2026-12-20",
+  "asOf": "2026-12-21",
+  "fetchedAt": "2026-12-21",
   "sourceName": "各務原市「保育所等の空き状況」",
   "sourceUrl": "https://www.city.kakamigahara.lg.jp/kodomo/hoiku/1002269/1002272.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/002/272/r9.1gatsu.pdf"
+    "vacancy": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/002/272/r9.2akijyoukyou.pdf"
   },
   "metrics": [
     "symbol"
@@ -96,11 +96,11 @@
       ],
       "symbols": [
         "×",
-        "①",
-        "①",
+        "×",
+        "②",
         "①",
         "×",
-        "①"
+        "×"
       ]
     },
     {
@@ -117,10 +117,10 @@
         null
       ],
       "symbols": [
+        "①",
         "×",
         "×",
         "①",
-        "②",
         "×",
         "①"
       ]
@@ -143,8 +143,8 @@
         "×",
         "×",
         "×",
-        "①",
-        "×"
+        "×",
+        "①"
       ]
     },
     {
@@ -161,11 +161,11 @@
         null
       ],
       "symbols": [
+        "×",
+        "×",
+        "×",
+        "×",
         "①",
-        "×",
-        "×",
-        "×",
-        "×",
         "×"
       ]
     },
@@ -249,8 +249,8 @@
         null
       ],
       "symbols": [
-        "①",
-        "①",
+        "×",
+        "×",
         "×",
         "×",
         "×",
@@ -271,8 +271,8 @@
         null
       ],
       "symbols": [
-        "①",
-        "①",
+        "×",
+        "×",
         "①",
         "×",
         "×",
@@ -319,7 +319,7 @@
         "×",
         "×",
         "×",
-        "①",
+        "×",
         "×"
       ]
     },
@@ -406,7 +406,7 @@
         "×",
         "×",
         "×",
-        "②",
+        "③",
         "×",
         "×"
       ]
@@ -448,9 +448,9 @@
       ],
       "symbols": [
         "×",
-        "×",
-        "×",
         "①",
+        "×",
+        "×",
         "×",
         "×"
       ]
@@ -493,7 +493,7 @@
       "symbols": [
         "①",
         "①",
-        "①",
+        "×",
         "×",
         "×",
         "×"
@@ -559,7 +559,7 @@
       "symbols": [
         "×",
         "×",
-        "④",
+        "①",
         "×",
         "×",
         "×"
@@ -689,7 +689,7 @@
         null
       ],
       "symbols": [
-        "①",
+        "×",
         "×",
         "×",
         null,
@@ -756,7 +756,7 @@
       ],
       "symbols": [
         "×",
-        "②",
+        "①",
         "×",
         null,
         null,
@@ -799,7 +799,7 @@
         null
       ],
       "symbols": [
-        "①",
+        "×",
         "×",
         "①",
         null,

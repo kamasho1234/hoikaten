@@ -2,12 +2,12 @@
   "municipalitySlug": "kaminokawa",
   "municipalityName": "上三川町",
   "prefecture": "栃木県",
-  "asOf": "2026-11-20",
-  "fetchedAt": "2026-12-20",
+  "asOf": "2026-12-18",
+  "fetchedAt": "2026-12-21",
   "sourceName": "上三川町「町内保育施設空き状況」",
   "sourceUrl": "https://www.town.kaminokawa.lg.jp/0016/info-0000002368-0.html",
   "sourceFiles": {
-    "vacancy": "https://www.town.kaminokawa.lg.jp/manage/contents/upload/6afd4d2e17b0e.pdf"
+    "vacancy": "https://www.town.kaminokawa.lg.jp/manage/contents/upload/6b24bc9f0a917.pdf"
   },
   "metrics": [
     "symbol"
@@ -95,7 +95,7 @@
       "symbols": [
         "△",
         "×",
-        "△",
+        "×",
         "△",
         "×",
         "×"
@@ -137,7 +137,7 @@
         null
       ],
       "symbols": [
-        "×",
+        "△",
         "△",
         "△",
         "×",
@@ -159,11 +159,11 @@
         null
       ],
       "symbols": [
-        "△",
+        "〇",
         "×",
         "×",
         "△",
-        "×",
+        "△",
         "×"
       ]
     },
@@ -203,7 +203,7 @@
         null
       ],
       "symbols": [
-        "×",
+        "△",
         "△",
         "△",
         "〇",
@@ -226,11 +226,11 @@
       ],
       "symbols": [
         "×",
-        "△",
         "×",
         "×",
-        "△",
-        "△"
+        "×",
+        "×",
+        "×"
       ]
     },
     {

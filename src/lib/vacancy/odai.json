@@ -2,8 +2,8 @@
   "municipalitySlug": "odai",
   "municipalityName": "大台町",
   "prefecture": "三重県",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-20",
+  "asOf": "2026-12-21",
+  "fetchedAt": "2026-12-21",
   "sourceName": "大台町「保育園・認定こども園の空き状況」",
   "sourceUrl": "https://www.odaitown.jp/kosodate_kyoiku/hoikusho_kodomoen_yochien/3096.html",
   "sourceFiles": {
@@ -55,9 +55,9 @@
       "w": null,
       "c": null,
       "vacancy": [
+        0,
+        2,
         1,
-        2,
-        2,
         0,
         9,
         17
