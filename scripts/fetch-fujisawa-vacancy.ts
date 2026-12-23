@@ -102,9 +102,9 @@ async function main() {
     .map((l) => {
       const m = l.text.match(/^令和(\d+)年(\d+)月クラス別空き状況/);
       if (!m) return null;
-      const fiscalYear = reiwaToYear(Number(m[1]));
+      // 「令和○年○月」は年度ではなく暦年。
+      const year = reiwaToYear(Number(m[1]));
       const month = Number(m[2]);
-      const year = month <= 3 ? fiscalYear + 1 : fiscalYear;
       const asOf = l.text.match(/（令和(\d+)年(\d+)月(\d+)日時点）/);
       return { ...l, year, month, asOf, sortKey: year * 100 + month };
     })
@@ -216,8 +216,9 @@ async function main() {
       }
     }
 
+    const subtitle = `${latest.year}年${latest.month}月入所の調整を行った時点の空き状況`;
     const previous = fs.existsSync(OUT_PATH)
-      ? (JSON.parse(fs.readFileSync(OUT_PATH, "utf-8")) as { asOf?: string; facilities?: unknown[]; sourceFiles?: Record<string, string> })
+      ? (JSON.parse(fs.readFileSync(OUT_PATH, "utf-8")) as { asOf?: string; subtitle?: string; facilities?: unknown[]; sourceFiles?: Record<string, string> })
       : null;
     if (previous?.facilities && facilities.length < previous.facilities.length * 0.9) {
       fail(
@@ -228,6 +229,7 @@ async function main() {
     // 取り込み元のURLも同じときだけ、書き換えを見送る
     if (
       previous?.asOf === asOf &&
+      previous?.subtitle === subtitle &&
       previous?.sourceFiles?.vacancy === latest.url &&
       JSON.stringify(previous?.facilities ?? null) === JSON.stringify(facilities)
     ) {
@@ -244,7 +246,7 @@ async function main() {
       sourceUrl: INDEX_URL,
       sourceFiles: { vacancy: latest.url },
       metrics: ["symbol"],
-      subtitle: `${latest.year}年${latest.month}月入所の調整を行った時点の空き状況`,
+      subtitle,
       notes: [
         "藤沢市は空きを人数ではなく記号で公表しています。当サイトでも公式の記号のまま載せています。",
         "退園や内定辞退、施設の都合などにより、次の月の入所審査の時点では空き状況が変わっていることがあります。",

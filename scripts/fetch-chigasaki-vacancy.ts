@@ -131,9 +131,9 @@ async function main() {
       .map((l) => {
         const m = l.text.match(pattern);
         if (!m) return null;
-        const fiscalYear = reiwaToYear(Number(m[1]));
+        // 「令和○年○月」は年度ではなく暦年。
+        const year = reiwaToYear(Number(m[1]));
         const month = Number(m[2]);
-        const year = month <= 3 ? fiscalYear + 1 : fiscalYear;
         return { ...l, year, month, sortKey: year * 100 + month };
       })
       .filter((v): v is NonNullable<typeof v> => v !== null);
@@ -326,8 +326,9 @@ async function main() {
       if (!marks.has(item.mark)) fail(`凡例にある「${item.mark}」が表に1つも出てきません`);
     }
 
+    const subtitle = `${vacancyLink.year}年${vacancyLink.month}月審査終了後の空き状況`;
     const previous = fs.existsSync(OUT_PATH)
-      ? (JSON.parse(fs.readFileSync(OUT_PATH, "utf-8")) as { asOf?: string; facilities?: unknown[]; sourceFiles?: Record<string, string> })
+      ? (JSON.parse(fs.readFileSync(OUT_PATH, "utf-8")) as { asOf?: string; subtitle?: string; facilities?: unknown[]; sourceFiles?: Record<string, string> })
       : null;
     if (previous?.facilities && facilities.length < previous.facilities.length * 0.9) {
       fail(
@@ -338,6 +339,7 @@ async function main() {
     // 取り込み元の一式も同じときだけ、書き換えを見送る
     if (
       previous?.asOf === asOf &&
+      previous?.subtitle === subtitle &&
       JSON.stringify(previous?.sourceFiles ?? {}) === JSON.stringify({ vacancy: vacancyLink.url, waiting: waitingLink.url }) &&
       JSON.stringify(previous?.facilities ?? null) === JSON.stringify(facilities)
     ) {
@@ -354,7 +356,7 @@ async function main() {
       sourceUrl: INDEX_URL,
       sourceFiles: { vacancy: vacancyLink.url, waiting: waitingLink.url },
       metrics: ["symbol", "waiting"],
-      subtitle: `${vacancyLink.year}年${vacancyLink.month}月審査終了後の空き状況`,
+      subtitle,
       notes: [
         "茅ヶ崎市は空きを人数ではなく記号で公表しています。当サイトでも公式の記号のまま載せています。待機児童数は公式が出している実数です。",
         "受け入れ対象外のクラス（公式の表で網掛けになっているところ）は「—」にしています。",
