@@ -2,11 +2,11 @@
   "municipalitySlug": "kagoshima",
   "municipalityName": "鹿児島市",
   "asOf": "2026-12-22",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "sourceName": "鹿児島市「保育施設空き状況一覧」",
   "sourceUrl": "https://www.city.kagoshima.lg.jp/kosodate/hoiku/kosodate/kosodate/hoikusho/hoikusho/hoikusisetuaki.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.kagoshima.lg.jp/kosodate/hoiku/kosodate/kosodate/hoikusho/hoikusho/documents/h.pdf"
+    "vacancy": "https://www.city.kagoshima.lg.jp/kosodate/hoiku/kosodate/kosodate/hoikusho/hoikusho/documents/k.pdf"
   },
   "metrics": [
     "symbol"
@@ -187,7 +187,7 @@
     {"id":"谷山-影原保育園","name":"影原保育園","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","○","×","○","×","×"]},
     {"id":"谷山-あいぼりー保育園","name":"あいぼりー保育園","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山-ペコちゃん保育園清和","name":"ペコちゃん保育園清和","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
-    {"id":"谷山-のーすぽーる保育園","name":"のーすぽーる保育園","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","○","×","×","×","×"]},
+    {"id":"谷山-のーすぽーる保育園","name":"のーすぽーる保育園","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山-いちょうのき保育園","name":"いちょうのき保育園","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山-福平保育園","name":"福平保育園","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山-南谷山保育園","name":"南谷山保育園","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["○","○","×","×","×","×"]},

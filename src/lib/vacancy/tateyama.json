@@ -2,12 +2,12 @@
   "municipalitySlug": "tateyama",
   "municipalityName": "館山市",
   "prefecture": "千葉県",
-  "asOf": "2026-11-25",
-  "fetchedAt": "2026-12-23",
+  "asOf": "2026-12-24",
+  "fetchedAt": "2026-12-24",
   "sourceName": "館山市「保育施設空き状況」",
   "sourceUrl": "https://www.city.tateyama.chiba.jp/kodomo/page100001.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.tateyama.chiba.jp/files/300403627.pdf"
+    "vacancy": "https://www.city.tateyama.chiba.jp/files/300404089.pdf"
   },
   "metrics": [
     "symbol"
@@ -53,11 +53,11 @@
         null
       ],
       "symbols": [
+        "○",
         "×",
-        "△",
         "×",
-        "△",
         "×",
+        "○",
         "○"
       ]
     },
@@ -75,8 +75,8 @@
         null
       ],
       "symbols": [
-        "×",
-        "×",
+        "○",
+        "○",
         "○",
         "○",
         "○",
@@ -99,7 +99,7 @@
       "symbols": [
         "×",
         "×",
-        "○",
+        "×",
         "×",
         "○",
         "×"
@@ -119,9 +119,9 @@
         null
       ],
       "symbols": [
+        "○",
         "△",
         "△",
-        "×",
         "○",
         "○",
         "○"
@@ -142,7 +142,7 @@
       ],
       "symbols": [
         "×",
-        "×",
+        "○",
         "○",
         "×",
         "×",
@@ -185,8 +185,8 @@
         null
       ],
       "symbols": [
+        "×",
         "○",
-        "△",
         "○",
         "○",
         "○",
@@ -251,7 +251,7 @@
         null
       ],
       "symbols": [
-        "○",
+        "×",
         "×",
         "×",
         "×",

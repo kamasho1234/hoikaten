@@ -2,12 +2,12 @@
   "municipalitySlug": "misato-saitama",
   "municipalityName": "三郷市",
   "prefecture": "埼玉県",
-  "asOf": "2026-11-25",
-  "fetchedAt": "2026-12-23",
+  "asOf": "2026-12-22",
+  "fetchedAt": "2026-12-24",
   "sourceName": "三郷市「保育所（園）の入所可能人数」",
   "sourceUrl": "https://www.city.misato.lg.jp/soshiki/kodomomirai/sukoyaka/5/12106.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.misato.lg.jp/material/files/group/35/akiwaku-2026-12.pdf"
+    "vacancy": "https://www.city.misato.lg.jp/material/files/group/35/akiwaku-2027-1.pdf"
   },
   "metrics": [
     "symbol"
@@ -191,7 +191,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "▲",
         "×",
         "×",
         "×"
@@ -214,7 +214,7 @@
         "×",
         "×",
         "×",
-        "〇",
+        "◎",
         "×",
         "×"
       ]
@@ -279,8 +279,8 @@
       "symbols": [
         "×",
         "×",
-        "×",
-        "×",
+        "▲",
+        "▲",
         "×",
         "×"
       ]
@@ -301,7 +301,7 @@
       "symbols": [
         "×",
         "×",
-        "▲",
+        "×",
         "◎",
         "×",
         "▲"
@@ -410,7 +410,7 @@
       ],
       "symbols": [
         "×",
-        "×",
+        "▲",
         "×",
         "×",
         "×",
@@ -458,7 +458,7 @@
         "×",
         "▲",
         "×",
-        "〇"
+        "▲"
       ]
     },
     {
@@ -653,7 +653,7 @@
       "symbols": [
         "×",
         "×",
-        "▲",
+        "×",
         "×",
         "×",
         "▲"
@@ -784,8 +784,8 @@
       ],
       "symbols": [
         "×",
-        "×",
         "▲",
+        "×",
         "×",
         "×",
         "×"
