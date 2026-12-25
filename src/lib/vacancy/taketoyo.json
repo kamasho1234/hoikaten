@@ -2,8 +2,8 @@
   "municipalitySlug": "taketoyo",
   "municipalityName": "武豊町",
   "prefecture": "愛知県",
-  "asOf": "2026-11-24",
-  "fetchedAt": "2026-12-24",
+  "asOf": "2026-12-24",
+  "fetchedAt": "2026-12-25",
   "sourceName": "武豊町「保育所等空き状況」",
   "sourceUrl": "https://www.town.taketoyo.lg.jp/kosodate/1001514/1001968/1005999.html",
   "sourceFiles": {
@@ -91,7 +91,7 @@
       ],
       "symbols": [
         "×",
-        "×",
+        "○",
         "×",
         "○",
         "×",
@@ -114,7 +114,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "○",
         "○",
         "×",
         "×"
@@ -157,7 +157,7 @@
       ],
       "symbols": [
         "×",
-        "○",
+        "×",
         "×",
         "○",
         "×",
@@ -267,7 +267,7 @@
       ],
       "symbols": [
         "×",
-        "○",
+        "×",
         "○",
         "×",
         "×",

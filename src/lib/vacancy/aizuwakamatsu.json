@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "aizuwakamatsu",
   "municipalityName": "会津若松市",
-  "asOf": "2026-11-27",
-  "fetchedAt": "2026-12-24",
+  "asOf": "2026-12-24",
+  "fetchedAt": "2026-12-25",
   "sourceName": "会津若松市「保育所・認定こども園（保育部分）受入予定数」",
   "sourceUrl": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024092400010/",
   "sourceFiles": {
-    "vacancy": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024092400010/file_contents/20261127.pdf"
+    "vacancy": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2024092400010/file_contents/20261224.pdf"
   },
   "metrics": [
     "symbol"
@@ -234,7 +234,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "▲",
         "▲",
         "▲",
         "×",
@@ -278,7 +278,7 @@
         null
       ],
       "symbols": [
-        "▲",
+        "×",
         "▲",
         "△",
         "△",
@@ -300,8 +300,8 @@
         null
       ],
       "symbols": [
-        "×",
-        "×",
+        "▲",
+        "▲",
         "×",
         "×",
         "×",
@@ -410,7 +410,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "〇",
         "▲",
@@ -435,7 +435,7 @@
         "▲",
         "〇",
         "〇",
-        "〇",
+        "△",
         "〇",
         "▲"
       ]
@@ -476,7 +476,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "▲",
         "△",
         "×",
         "×",
@@ -543,7 +543,7 @@
       ],
       "symbols": [
         "×",
-        "×",
+        "▲",
         "▲",
         "△",
         "×",
@@ -564,7 +564,7 @@
         null
       ],
       "symbols": [
-        "▲",
+        "×",
         "△",
         "▲",
         "△",
@@ -740,7 +740,7 @@
         null
       ],
       "symbols": [
-        "▲",
+        "×",
         "×",
         "▲",
         null,

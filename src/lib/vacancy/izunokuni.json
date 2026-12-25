@@ -2,12 +2,12 @@
   "municipalitySlug": "izunokuni",
   "municipalityName": "伊豆の国市",
   "prefecture": "静岡県",
-  "asOf": "2026-11-26",
-  "fetchedAt": "2026-12-24",
+  "asOf": "2026-12-24",
+  "fetchedAt": "2026-12-25",
   "sourceName": "伊豆の国市「保育園等の受入予定状況」",
   "sourceUrl": "https://www.city.izunokuni.shizuoka.jp/youji/manabi/hoikuen/index.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.izunokuni.shizuoka.jp/youji/manabi/hoikuen/documents/1gatuukeire.pdf"
+    "vacancy": "https://www.city.izunokuni.shizuoka.jp/youji/manabi/hoikuen/documents/2gatuukeire.pdf"
   },
   "metrics": [
     "symbol"
@@ -57,7 +57,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "×",
         "×",
@@ -102,7 +102,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "△",
         null,
         null,
@@ -128,7 +128,7 @@
         "×",
         "×",
         "×",
-        "△"
+        "×"
       ]
     },
     {
@@ -145,7 +145,7 @@
         null
       ],
       "symbols": [
-        "○",
+        "×",
         "×",
         "×",
         "×",
@@ -168,7 +168,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "×",
         "×",
         "×",

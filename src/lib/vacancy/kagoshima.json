@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "kagoshima",
   "municipalityName": "鹿児島市",
-  "asOf": "2026-12-22",
-  "fetchedAt": "2026-12-24",
+  "asOf": "2026-12-24",
+  "fetchedAt": "2026-12-25",
   "sourceName": "鹿児島市「保育施設空き状況一覧」",
   "sourceUrl": "https://www.city.kagoshima.lg.jp/kosodate/hoiku/kosodate/kosodate/hoikusho/hoikusho/hoikusisetuaki.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.kagoshima.lg.jp/kosodate/hoiku/kosodate/kosodate/hoikusho/hoikusho/documents/k.pdf"
+    "vacancy": "https://www.city.kagoshima.lg.jp/kosodate/hoiku/kosodate/kosodate/hoikusho/hoikusho/documents/l_1.pdf"
   },
   "metrics": [
     "symbol"
@@ -175,7 +175,7 @@
     {"id":"谷山北部-ひまわり幼稚園","name":"ひまわり幼稚園","w":5,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山北部-錦城幼稚園","name":"錦城幼稚園","w":5,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","○","×","×","×"]},
     {"id":"谷山北部-あいのほしこども園","name":"あいのほしこども園","w":5,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["○","○","○","×","○","×"]},
-    {"id":"谷山北部-ほしのここども園","name":"ほしのここども園","w":5,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["○","○","×","×","×","×"]},
+    {"id":"谷山北部-ほしのここども園","name":"ほしのここども園","w":5,"c":1,"vacancy":[null,null,null,null,null,null],"symbols":["○","○","○","×","×","×"]},
     {"id":"谷山北部-恵愛こども園","name":"恵愛こども園","w":5,"c":4,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山北部-上樋ちぇれすてこども園","name":"上樋ちぇれすてこども園","w":5,"c":4,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},
     {"id":"谷山-サウスこまどり保育園","name":"サウスこまどり保育園","w":6,"c":0,"vacancy":[null,null,null,null,null,null],"symbols":["×","×","×","×","×","×"]},

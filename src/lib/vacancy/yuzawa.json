@@ -2,12 +2,12 @@
   "municipalitySlug": "yuzawa",
   "municipalityName": "湯沢市",
   "prefecture": "秋田県",
-  "asOf": "2026-11-20",
-  "fetchedAt": "2026-12-24",
+  "asOf": "2026-12-25",
+  "fetchedAt": "2026-12-25",
   "sourceName": "湯沢市「保育所等受入可能状況」",
   "sourceUrl": "https://www.city-yuzawa.jp/site/kosodate-navi/6085.html",
   "sourceFiles": {
-    "vacancy": "https://www.city-yuzawa.jp/uploaded/attachment/38001.pdf"
+    "vacancy": "https://www.city-yuzawa.jp/uploaded/attachment/38506.pdf"
   },
   "metrics": [
     "symbol"
@@ -103,9 +103,9 @@
         "△",
         "△",
         "×",
-        "〇",
-        "〇",
-        "△"
+        "△",
+        "△",
+        "×"
       ]
     },
     {
@@ -122,7 +122,7 @@
         null
       ],
       "symbols": [
-        "〇",
+        "△",
         "×",
         "×",
         "〇",
@@ -188,7 +188,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "〇",
         "〇",
         "×",
@@ -232,7 +232,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "〇",
         "〇",
         "〇",
@@ -254,7 +254,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "×",
         "×",
