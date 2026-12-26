@@ -2,11 +2,11 @@
   "municipalitySlug": "tsukuba",
   "municipalityName": "つくば市",
   "asOf": "2026-12-25",
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2026-12-26",
   "sourceName": "つくば市「保育施設空き情報」",
   "sourceUrl": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/kodomobuyojihoikuka/gyomuannai/2/1005950.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.tsukuba.lg.jp/material/files/group/65/R090201akijokyo.pdf"
+    "vacancy": "https://www.city.tsukuba.lg.jp/material/files/group/65/R090201akijoukyou.pdf"
   },
   "metrics": [
     "vacancy",
@@ -84,7 +84,7 @@
     {"id":"62","name":"ラ・フェリーチェ保育園","w":null,"c":3,"vacancy":[0,0,0,null,null,null],"enrolled":[6,8,8,null,null,null]},
     {"id":"63","name":"なかよし保育園","w":null,"c":3,"vacancy":[0,0,0,null,null,null],"enrolled":[6,8,8,null,null,null]},
     {"id":"64","name":"どんぐり","w":null,"c":3,"vacancy":[0,0,0,null,null,null],"enrolled":[3,11,7,null,null,null]},
-    {"id":"65","name":"つくばきらり保育園","w":null,"c":2,"vacancy":[0,0,0,0,0,0],"enrolled":[6,15,15,15,15,15]},
+    {"id":"65","name":"つくばきらり保育園","w":null,"c":2,"vacancy":[3,0,1,0,0,0],"enrolled":[6,15,14,15,15,15]},
     {"id":"66","name":"学園の森どろんこ保育園","w":null,"c":2,"vacancy":[0,0,0,0,0,0],"enrolled":[15,15,15,15,15,15]},
     {"id":"67","name":"学園の森こども園（2・3号）","w":null,"c":1,"vacancy":[0,0,0,0,0,0],"enrolled":[15,19,19,19,16,18]},
     {"id":"68","name":"みどり流星こども園（2・3号）","w":null,"c":1,"vacancy":[0,0,0,0,0,0],"enrolled":[3,13,13,15,14,15]},
