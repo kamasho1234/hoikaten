@@ -3,11 +3,11 @@
   "municipalityName": "津幡町",
   "prefecture": "石川県",
   "asOf": "2026-12-25",
-  "fetchedAt": "2026-12-27",
+  "fetchedAt": "2026-12-28",
   "sourceName": "津幡町「保育施設等の空き状況表」",
   "sourceUrl": "https://www.town.tsubata.lg.jp/page/10656.html",
   "sourceFiles": {
-    "vacancy": "https://www.town.tsubata.lg.jp/uploaded/attachment/8583.pdf"
+    "vacancy": "https://www.town.tsubata.lg.jp/uploaded/attachment/8595.pdf"
   },
   "metrics": [
     "symbol"

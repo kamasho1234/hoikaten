@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "moriguchi",
   "municipalityName": "守口市",
-  "asOf": "2026-11-27",
-  "fetchedAt": "2026-12-27",
+  "asOf": "2026-12-28",
+  "fetchedAt": "2026-12-28",
   "sourceName": "守口市「認定こども園等（2・3号認定）受入可能枠一覧表」",
   "sourceUrl": "https://www.city.moriguchi.osaka.jp/kakukanoannai/kodomobu/hoikuyochienka/ninteikodomoentou/hoikusyonyuen/3052.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.moriguchi.osaka.jp/material/files/group/4/ukeirewaku20261127.pdf"
+    "vacancy": "https://www.city.moriguchi.osaka.jp/material/files/group/4/ukeirewaku20261228.pdf"
   },
   "metrics": [
     "vacancy"
@@ -242,7 +242,7 @@
       "c": 1,
       "vacancy": [
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -381,9 +381,9 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        1,
         0,
-        1,
+        0,
+        0,
         0,
         0,
         0
@@ -470,7 +470,7 @@
         0,
         0,
         0,
-        0
+        10
       ]
     },
     {
@@ -593,7 +593,7 @@
       "vacancy": [
         0,
         0,
-        1,
+        0,
         null,
         null,
         null
@@ -649,7 +649,7 @@
       "vacancy": [
         1,
         0,
-        1,
+        0,
         null,
         null,
         null
@@ -661,7 +661,7 @@
       "w": null,
       "c": 3,
       "vacancy": [
-        1,
+        0,
         0,
         0,
         null,
@@ -675,7 +675,7 @@
       "w": null,
       "c": 3,
       "vacancy": [
-        0,
+        1,
         0,
         0,
         null,
@@ -815,7 +815,7 @@
       "w": null,
       "c": 3,
       "vacancy": [
-        0,
+        1,
         0,
         0,
         null,
@@ -872,7 +872,7 @@
       "c": 3,
       "vacancy": [
         0,
-        1,
+        0,
         0,
         null,
         null,

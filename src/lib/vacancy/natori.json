@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "natori",
   "municipalityName": "名取市",
-  "asOf": "2026-11-30",
-  "fetchedAt": "2026-12-27",
+  "asOf": "2026-12-28",
+  "fetchedAt": "2026-12-28",
   "sourceName": "名取市「欠員状況表」",
   "sourceUrl": "https://www.city.natori.miyagi.jp/site/kosodate/34918.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.natori.miyagi.jp/uploaded/attachment/26845.pdf"
+    "vacancy": "https://www.city.natori.miyagi.jp/uploaded/attachment/27157.pdf"
   },
   "metrics": [
     "symbol"
@@ -193,7 +193,7 @@
         "×",
         "×",
         "×",
-        "○",
+        "×",
         "×",
         "×"
       ]
@@ -344,7 +344,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "×",
         "×",
@@ -411,7 +411,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "×",
         null,
         null,
@@ -586,7 +586,7 @@
         null
       ],
       "symbols": [
-        "○",
+        "×",
         "×",
         "×",
         null,
