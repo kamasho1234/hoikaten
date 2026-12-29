@@ -2,12 +2,12 @@
   "municipalitySlug": "atsuma",
   "municipalityName": "厚真町",
   "prefecture": "北海道",
-  "asOf": "2026-11-25",
-  "fetchedAt": "2026-12-27",
+  "asOf": "2026-12-25",
+  "fetchedAt": "2026-12-29",
   "sourceName": "厚真町「こども園の空き状況」",
   "sourceUrl": "https://www.town.atsuma.lg.jp/page/1030.html",
   "sourceFiles": {
-    "vacancy": "https://www.town.atsuma.lg.jp/uploaded/attachment/5843.pdf"
+    "vacancy": "https://www.town.atsuma.lg.jp/uploaded/attachment/6015.pdf"
   },
   "metrics": [
     "symbol"
