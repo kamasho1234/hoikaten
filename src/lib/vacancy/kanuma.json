@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "kanuma",
   "municipalityName": "鹿沼市",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-31",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "鹿沼市「認可保育施設受入れ状況一覧」",
   "sourceUrl": "https://www.city.kanuma.tochigi.jp/0192/info-0000010787-0.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.kanuma.tochigi.jp/manage/contents/upload/6b053a5a11452.pdf"
+    "vacancy": "https://www.city.kanuma.tochigi.jp/manage/contents/upload/6b2b19807665c.pdf"
   },
   "metrics": [
     "symbol"
@@ -56,8 +56,8 @@
         "×",
         "△",
         "△",
-        "×",
-        "×"
+        "△",
+        "△"
       ]
     },
     {
@@ -75,11 +75,11 @@
       ],
       "symbols": [
         "×",
-        "△",
         "×",
-        "△",
-        "△",
-        "△"
+        "×",
+        "×",
+        "×",
+        "×"
       ]
     },
     {
@@ -99,7 +99,7 @@
         "×",
         "×",
         "×",
-        "△",
+        "×",
         "×",
         "×"
       ]
@@ -143,9 +143,9 @@
         "×",
         "△",
         "×",
+        "×",
         "△",
-        "△",
-        "△"
+        "×"
       ]
     },
     {
@@ -186,7 +186,7 @@
       "symbols": [
         "×",
         "×",
-        "△",
+        "×",
         "△",
         null,
         null
@@ -251,7 +251,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "×",
         "×",
         "×",
@@ -647,7 +647,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "×",
         "△",
         "×",

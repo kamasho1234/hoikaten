@@ -1,8 +1,8 @@
 {
   "municipalitySlug": "futtsu",
   "municipalityName": "富津市",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-31",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "富津市「保育所（園）・認定こども園の受入状況」",
   "sourceUrl": "https://www.city.futtsu.lg.jp/0000004879.html",
   "sourceFiles": {
@@ -244,7 +244,7 @@
       ],
       "symbols": [
         "○",
-        "✕",
+        "○",
         "○",
         "○",
         "○",

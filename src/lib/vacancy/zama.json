@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "zama",
   "municipalityName": "座間市",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-31",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "座間市「保育所等クラス年齢別次回選考可能人数」",
   "sourceUrl": "https://www.city.zama.kanagawa.jp/kosodate/hoiku/hoikuen/1003156.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/003/156/senkou_20271.pdf"
+    "vacancy": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/003/156/senkou_207022.pdf"
   },
   "metrics": [
     "vacancy"
@@ -101,7 +101,7 @@
       "vacancy": [
         0,
         0,
-        0,
+        1,
         0,
         0,
         0
@@ -185,7 +185,7 @@
       "vacancy": [
         0,
         0,
-        1,
+        0,
         0,
         0,
         0
@@ -257,7 +257,7 @@
         0,
         0,
         0,
-        0,
+        1,
         0
       ]
     },
@@ -284,7 +284,7 @@
         0,
         0,
         0,
-        1,
+        0,
         0,
         0
       ]
@@ -351,7 +351,7 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        1,
+        0,
         0,
         0,
         0,
@@ -365,8 +365,8 @@
       "w": null,
       "c": 1,
       "vacancy": [
-        1,
         0,
+        1,
         0,
         0,
         0,
@@ -507,7 +507,7 @@
       "vacancy": [
         0,
         0,
-        2,
+        1,
         0,
         0,
         0

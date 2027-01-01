@@ -1,8 +1,8 @@
 {
   "municipalitySlug": "mizuho",
   "municipalityName": "瑞穂町",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-31",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "瑞穂町「保育園の空き状況」",
   "sourceUrl": "https://www.town.mizuho.tokyo.jp/kosodate/004/001/p011207.html",
   "sourceFiles": {
@@ -97,7 +97,7 @@
       "vacancy": [
         0,
         0,
-        0,
+        1,
         0,
         0,
         2
@@ -111,7 +111,7 @@
       "vacancy": [
         0,
         0,
-        1,
+        0,
         5,
         2,
         6
@@ -139,8 +139,8 @@
       "vacancy": [
         0,
         0,
-        2,
-        2,
+        1,
+        1,
         0,
         0
       ]
@@ -151,10 +151,10 @@
       "w": null,
       "c": null,
       "vacancy": [
-        2,
+        0,
         0,
         3,
-        6,
+        5,
         4,
         0
       ]

@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "joetsu",
   "municipalityName": "上越市",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-31",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "上越市「保育園・認定こども園（2・3号）の空き状況」",
   "sourceUrl": "https://www.city.joetsu.niigata.jp/soshiki/hoiku/hoikuakijokyou.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.joetsu.niigata.jp/uploaded/attachment/292458.pdf"
+    "vacancy": "https://www.city.joetsu.niigata.jp/uploaded/attachment/293690.pdf"
   },
   "metrics": [
     "symbol"
@@ -385,8 +385,8 @@
         null
       ],
       "symbols": [
-        "×",
-        "×",
+        "△",
+        "△",
         "△",
         "×",
         "×",
@@ -475,10 +475,10 @@
       "symbols": [
         "△",
         "△",
-        "△",
-        "◎",
         "○",
-        "◎"
+        "△",
+        "○",
+        "○"
       ]
     },
     {
@@ -803,8 +803,8 @@
         null
       ],
       "symbols": [
-        "△",
-        "△",
+        "×",
+        "×",
         "○",
         "×",
         "×",
@@ -849,7 +849,7 @@
       "symbols": [
         "×",
         "×",
-        "△",
+        "×",
         "○",
         "×",
         "×"
@@ -1004,7 +1004,7 @@
         "×",
         "×",
         "△",
-        "△",
+        "×",
         "×",
         "×"
       ]
@@ -1135,7 +1135,7 @@
       "symbols": [
         "△",
         "△",
-        "△",
+        "×",
         "△",
         "×",
         "×"
@@ -1157,7 +1157,7 @@
       "symbols": [
         "×",
         "×",
-        "○",
+        "△",
         "○",
         "◎",
         "◎"
@@ -1375,8 +1375,8 @@
         null
       ],
       "symbols": [
-        "×",
-        "×",
+        "△",
+        "△",
         "△",
         "◎",
         "◎",
@@ -1397,10 +1397,10 @@
         null
       ],
       "symbols": [
-        "×",
-        "×",
         "△",
         "△",
+        "△",
+        "◎",
         "◎",
         "◎"
       ]

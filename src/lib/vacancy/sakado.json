@@ -1,19 +1,19 @@
 {
   "municipalitySlug": "sakado",
   "municipalityName": "坂戸市",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-02",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "坂戸市「保育所等の空き状況」",
   "sourceUrl": "https://www.city.sakado.lg.jp/site/sakado-kosodate/41080.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.sakado.lg.jp/uploaded/attachment/37402.pdf"
+    "vacancy": "https://www.city.sakado.lg.jp/uploaded/attachment/37698.pdf"
   },
   "metrics": [
     "symbol"
   ],
-  "subtitle": "2027年1月1日入所の空き状況",
+  "subtitle": "2027年2月1日入所の空き状況",
   "notes": [
-    "坂戸市は空き状況を人数ではなく「空きあり」「空きなし」の記号で公表しています。これは2027年1月1日入所のもので、公式ページが2026-12-01に更新されたものです。",
+    "坂戸市は空き状況を人数ではなく「空きあり」「空きなし」の記号で公表しています。これは2027年2月1日入所のもので、公式ページが2027-01-01に更新されたものです。",
     "具体的な人数については非公表となります。",
     "公式の表で空らんになっている年齢は「—」にしています。その年齢のクラスがないことを表しています。"
   ],

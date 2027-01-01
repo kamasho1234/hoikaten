@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "kimitsu",
   "municipalityName": "君津市",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-31",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "君津市「君津市内保育施設の空き状況」",
   "sourceUrl": "https://www.city.kimitsu.lg.jp/site/kosodate/21446.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.kimitsu.lg.jp/uploaded/attachment/63475.pdf"
+    "vacancy": "https://www.city.kimitsu.lg.jp/uploaded/attachment/63919.pdf"
   },
   "metrics": [
     "symbol"
@@ -299,7 +299,7 @@
       "symbols": [
         "×",
         "×",
-        "△",
+        "×",
         "×",
         "×",
         "×"
@@ -473,7 +473,7 @@
         null
       ],
       "symbols": [
-        "×",
+        "△",
         "×",
         "×",
         null,

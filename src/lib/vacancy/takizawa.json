@@ -2,12 +2,12 @@
   "municipalitySlug": "takizawa",
   "municipalityName": "滝沢市",
   "prefecture": "岩手県",
-  "asOf": "2026-12-10",
-  "fetchedAt": "2026-12-31",
+  "asOf": "2026-12-30",
+  "fetchedAt": "2027-01-01",
   "sourceName": "滝沢市「保育施設の空き状況（入所枠）」",
   "sourceUrl": "https://www.city.takizawa.iwate.jp/kurashi/ikuji-kyoiku/hoikuen-yochien/hoikuen-goannai/contents-14844",
   "sourceFiles": {
-    "vacancy": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000000784_00/%E5%85%A5%E6%89%80%E6%9E%A0%EF%BC%88R9.1%EF%BC%89.pdf"
+    "vacancy": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000000784_00/%E5%85%A5%E6%89%80%E6%9E%A0%EF%BC%88R9.2%EF%BC%89.pdf"
   },
   "metrics": [
     "vacancy"
@@ -26,7 +26,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        1,
+        0,
         0,
         0,
         0,
@@ -41,10 +41,10 @@
       "c": null,
       "vacancy": [
         1,
-        1,
-        1,
         0,
         0,
+        0,
+        1,
         0
       ]
     },
@@ -54,8 +54,8 @@
       "w": null,
       "c": null,
       "vacancy": [
-        2,
-        3,
+        1,
+        1,
         0,
         0,
         0,
@@ -82,8 +82,8 @@
       "w": null,
       "c": null,
       "vacancy": [
-        4,
         3,
+        2,
         7,
         2,
         1,
@@ -110,9 +110,9 @@
       "w": null,
       "c": null,
       "vacancy": [
+        0,
+        1,
         2,
-        1,
-        1,
         0,
         1,
         0
@@ -124,8 +124,8 @@
       "w": null,
       "c": null,
       "vacancy": [
-        2,
-        2,
+        0,
+        1,
         0,
         0,
         0,
@@ -138,7 +138,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        2,
+        0,
         1,
         0,
         0,
@@ -183,7 +183,7 @@
         3,
         0,
         0,
-        0,
+        1,
         0,
         0
       ]
@@ -194,7 +194,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        1,
+        0,
         2,
         2,
         3,
@@ -237,7 +237,7 @@
       "c": null,
       "vacancy": [
         3,
-        4,
+        3,
         2,
         1,
         1,

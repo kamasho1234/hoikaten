@@ -2,12 +2,12 @@
   "municipalitySlug": "minamisoma",
   "municipalityName": "南相馬市",
   "prefecture": "福島県",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-31",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "南相馬市「認可保育施設の空き状況・申込み状況」",
   "sourceUrl": "https://www.city.minamisoma.lg.jp/portal/childcare/shussan_kosodate/5/5838.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.minamisoma.lg.jp/material/files/group/42/akijoukyou12gatu.pdf"
+    "vacancy": "https://www.city.minamisoma.lg.jp/material/files/group/42/akijoukyou1gatu.pdf"
   },
   "metrics": [
     "vacancy",
@@ -29,12 +29,12 @@
         0,
         0,
         0,
-        4,
-        4,
-        8
+        0,
+        2,
+        7
       ],
       "waiting": [
-        2,
+        3,
         0,
         1,
         0,
@@ -56,7 +56,7 @@
         0
       ],
       "waiting": [
-        10,
+        12,
         0,
         1,
         0,
@@ -100,7 +100,7 @@
         0
       ],
       "waiting": [
-        6,
+        8,
         1,
         0,
         0,
@@ -183,7 +183,7 @@
         null,
         null,
         0,
-        1,
+        0,
         0,
         0
       ],
@@ -203,7 +203,7 @@
       "c": null,
       "vacancy": [
         0,
-        1,
+        0,
         0,
         null,
         null,
@@ -224,7 +224,7 @@
       "w": null,
       "c": null,
       "vacancy": [
-        1,
+        0,
         0,
         null,
         null,
@@ -232,7 +232,7 @@
         null
       ],
       "waiting": [
-        5,
+        4,
         0,
         null,
         null,
@@ -276,7 +276,7 @@
         0
       ],
       "waiting": [
-        1,
+        0,
         2,
         0,
         0,
@@ -314,7 +314,7 @@
       "vacancy": [
         null,
         1,
-        1,
+        0,
         null,
         null,
         null

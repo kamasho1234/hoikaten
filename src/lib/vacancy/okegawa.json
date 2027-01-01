@@ -1,20 +1,20 @@
 {
   "municipalitySlug": "okegawa",
   "municipalityName": "桶川市",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-02",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "桶川市「保育施設の空き状況」",
   "sourceUrl": "https://www.city.okegawa.lg.jp/soshiki/fukushi/hoiku/hoikusho/nyusho/5958.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.okegawa.lg.jp/material/files/group/25/hoiku1getsu.pdf"
+    "vacancy": "https://www.city.okegawa.lg.jp/material/files/group/25/ukeirukanou20272.pdf"
   },
   "metrics": [
     "vacancy"
   ],
-  "subtitle": "2027年1月入所の受入可能人数",
+  "subtitle": "2027年2月入所の受入可能人数",
   "notes": [
-    "桶川市が公開しているのは2027年1月入所の受入可能人数で、2026-12-01時点のものです。",
-    "令和8年12月1日現在での令和9年1月入所受入可能人数です。",
+    "桶川市が公開しているのは2027年2月入所の受入可能人数で、2027-01-01時点のものです。",
+    "令和9年1月1日現在での令和9年2月入所受入可能人数です。",
     "今後の入所・退所・転園や保育士の配置状況等により変更となることがあります。"
   ],
   "wards": [],
@@ -40,7 +40,7 @@
     {"id":"桶川ときわこども園","name":"桶川ときわこども園","w":null,"c":2,"vacancy":[0,0,0,0,0,0]},
     {"id":"認定こども園ひだまり","name":"認定こども園ひだまり","w":null,"c":2,"vacancy":[null,0,0,0,0,0]},
     {"id":"うさぎこども園","name":"うさぎこども園","w":null,"c":2,"vacancy":[null,0,0,0,0,1]},
-    {"id":"あゆみ保育園","name":"あゆみ保育園","w":null,"c":3,"vacancy":[0,0,1,null,null,null]},
+    {"id":"あゆみ保育園","name":"あゆみ保育園","w":null,"c":3,"vacancy":[0,1,1,null,null,null]},
     {"id":"なのはな保育園","name":"なのはな保育園","w":null,"c":3,"vacancy":[0,0,0,null,null,null]},
     {"id":"バンビーナ桶川ビュータワー園","name":"バンビーナ桶川ビュータワー園","w":null,"c":3,"vacancy":[0,0,0,null,null,null]},
     {"id":"ひがし保育園乳児室","name":"ひがし保育園乳児室","w":null,"c":3,"vacancy":[0,0,null,null,null,null]},

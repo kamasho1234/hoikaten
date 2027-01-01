@@ -1,12 +1,12 @@
 {
   "municipalitySlug": "sanjo",
   "municipalityName": "三条市",
-  "asOf": "2026-12-01",
-  "fetchedAt": "2026-12-31",
+  "asOf": "2027-01-01",
+  "fetchedAt": "2027-01-01",
   "sourceName": "三条市「保育所・保育園・認定こども園・地域型保育事業実施施設空き状況」",
   "sourceUrl": "https://www.city.sanjo.niigata.jp/kosodate_kyoiku/kosodate/hoikujo_hoikuen_yochien_ninteikodomoen/11455.html",
   "sourceFiles": {
-    "vacancy": "https://www.city.sanjo.niigata.jp/material/files/group/28/akijoukyouR8-12-2.pdf"
+    "vacancy": "https://www.city.sanjo.niigata.jp/material/files/group/28/akijoukyouR9-1.pdf"
   },
   "metrics": [
     "symbol"
@@ -210,7 +210,7 @@
       ],
       "symbols": [
         "×",
-        "△",
+        "×",
         "○",
         "×",
         "×",
@@ -233,10 +233,10 @@
       "symbols": [
         "×",
         "△",
-        "○",
+        "×",
         "×",
         "○",
-        "○"
+        "△"
       ]
     },
     {
@@ -275,7 +275,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "×",
         "×",
         "×",
@@ -299,7 +299,7 @@
       "symbols": [
         "×",
         "△",
-        "△",
+        "×",
         "△",
         "○",
         "×"
@@ -321,7 +321,7 @@
       "symbols": [
         "×",
         "×",
-        "×",
+        "△",
         "×",
         "×",
         "○"
@@ -737,7 +737,7 @@
         null
       ],
       "symbols": [
-        "○",
+        "△",
         "△",
         "△",
         null,
@@ -759,7 +759,7 @@
         null
       ],
       "symbols": [
-        "△",
+        "×",
         "△",
         "△",
         null,
